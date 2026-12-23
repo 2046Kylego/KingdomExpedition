@@ -1,3 +1,19 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载《王国：两位君主》群岛远征 MOD 完整版（Windows x64）](https://github.com/2046Kylego/KingdomExpedition/raw/refs/heads/main/KingdomExpedition-0.2-Full-R56-2.5.4.zip)
+《群岛远征》是《王国：两位君主》的非官方战役 MOD。每次新开远征，航线和岛上资源都会重新排列。你可以查看航图，决定下一站去哪座岛，完成随机任务升级君主，再带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
+
+**支持单人和本地双人，不支持在线联机。** 需要 Steam 版游戏本体，部分内容需要对应 DLC。
+
+[下载群岛远征 R56 完整版（Windows x64 · 基于游戏 2.5.4）](https://github.com/2046Kylego/KingdomExpedition/raw/refs/heads/main/KingdomExpedition-0.2-Full-R56-2.5.4.zip)
+
+## 安装与开局
+
+1. 退出游戏，备份原版和已有的远征存档。首次安装时，将 ZIP 内的文件和文件夹解压到 `KingdomTwoCrowns.exe` 所在目录。已有加载器或同名文件时，请勿直接覆盖。
+2. 从 Steam 库启动游戏。首次启动需要联网，可能要等几分钟。弹窗选「是」进入独立远征存档，选「否」进入原版。切换存档需重启游戏。
+3. 选择远征后，打开游戏目录下的 `KingdomExpedition/Startup-R56.log`，确认本次启动记录中有 `storage redirected verified`。**如果没有弹窗或找不到这条记录，请退出游戏，不要继续或新建战役。**
+4. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
+
+## 常用操作
+
+- 按 **Tab** 打开王国编年史，查看航图、任务和君主成长。
+- 一、二号君主分别按 **F**、**L** 使用武器。手柄按 **X**（Xbox）或 **□**（PlayStation）。
