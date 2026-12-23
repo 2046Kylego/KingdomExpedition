@@ -1,19 +1,41 @@
 # 群岛远征 · Kingdom Expedition
 
-《群岛远征》是《王国：两位君主》的非官方战役 MOD。每次新开远征，航线和岛上资源都会重新排列。你可以查看航图，决定下一站去哪座岛，完成随机任务升级君主，再带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
+[下载 R57 完整版 / Download R57 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R57-2.5.4.zip) · [中文](#中文) · [English](#english)
 
-**支持单人和本地双人，不支持在线联机。** 需要 Steam 版游戏本体，部分内容需要对应 DLC。
+## 中文
 
-[下载群岛远征 R56 完整版（Windows x64 · 基于游戏 2.5.4）](https://github.com/2046Kylego/KingdomExpedition/raw/refs/heads/main/KingdomExpedition-0.2-Full-R56-2.5.4.zip)
+《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
 
-## 安装与开局
+**切换语言**　按 **Tab → 设置 → 语言 / Language**，按确认键循环选择「跟随游戏」「简体中文」或「English」。立即生效并自动保存。默认跟随游戏，中文显示简体中文，其他语言显示英文。缺少中文字体时使用英文。启动存档提示始终为双语。
 
-1. 退出游戏，备份原版和已有的远征存档。首次安装时，将 ZIP 内的文件和文件夹解压到 `KingdomTwoCrowns.exe` 所在目录。已有加载器或同名文件时，请勿直接覆盖。
-2. 从 Steam 库启动游戏。首次启动需要联网，可能要等几分钟。弹窗选「是」进入独立远征存档，选「否」进入原版。切换存档需重启游戏。
-3. 选择远征后，打开游戏目录下的 `KingdomExpedition/Startup-R56.log`，确认本次启动记录中有 `storage redirected verified`。**如果没有弹窗或找不到这条记录，请退出游戏，不要继续或新建战役。**
-4. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
+### 安装与开局
 
-## 常用操作
+1. 需要 Steam 版游戏和相应 DLC。退出游戏，备份原版和远征存档。
+2. **首次安装**时，将完整包解压到 `KingdomTwoCrowns.exe` 所在目录。首次启动需要联网，可能要等几分钟。已有加载器时请勿直接覆盖。
+3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
+4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
+5. 选择远征后，确认 `KingdomExpedition/Startup-R57.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
-- 按 **Tab** 打开王国编年史，查看航图、任务和君主成长。
-- 一、二号君主分别按 **F**、**L** 使用武器。手柄按 **X**（Xbox）或 **□**（PlayStation）。
+**操作**　Tab 打开王国编年史。手柄同时按下左右摇杆打开，由一号玩家操作。两位玩家分别按 F / L 使用武器，W / U 使用神器。手柄武器键为 X / □，神器键为 Y / △。
+
+## English
+
+Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
+
+**Language** — Press **Tab → Settings → 语言 / Language**. Press Confirm to cycle through Auto, 简体中文 and English. Changes apply immediately and are saved automatically. Auto uses Simplified Chinese for Chinese game languages and English otherwise. Without a supported Chinese font, the mod uses English. The startup save prompt always shows both languages.
+
+### Installation and first launch
+
+1. You need the Steam game and any applicable DLC. Close the game and back up both save profiles.
+2. **Clean install** — Extract the full ZIP beside `KingdomTwoCrowns.exe`. The first launch requires internet access and may take a few minutes. Do not overwrite an existing mod loader.
+3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
+4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R57.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+6. For a new campaign, move left once from Classic and select **Expedition**.
+
+**Controls** — Press Tab or click both sticks to open the Royal Chronicle. Player 1 controls it in co-op. P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / □ for weapons and Y / △ for relics.
+
+---
+
+Steam 2.5.4 为构建基线，R57 尚未在该版本实机验收。R57 targets Steam 2.5.4. Playtesting on that version is still pending.
