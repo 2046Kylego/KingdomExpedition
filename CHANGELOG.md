@@ -1,5 +1,11 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R61 · 黄金剑伤害与地面判定 / Golden Sword damage and ground hits
+
+**黄金剑**　每次命中的伤害从 10 点提高到 22 点。剑尖触地后 0.2 秒内，刚进入原攻击范围的地面目标也会受伤。对空判定仍持续到触地后 0.4 秒。每把剑每次挥击对同一目标只造成一次伤害。
+
+**Golden Sword**　Damage increased from 10 to 22 per hit. Ground targets that enter the original attack area within 0.2 seconds of impact now take damage too. The aerial hit window remains 0.4 seconds. Each sword can hit a given target only once per swing.
+
 ## R60 · 黄金剑对空斩击 / Golden Sword aerial strike
 
 **黄金剑**　挥刀光现在紧贴剑刃。剑尖触地后，金色剑气从落点直冲高空。对空判定持续到落地后 0.4 秒，飞行怪的身体边缘进入攻击范围也能命中。每次挥剑对同一目标只造成一次伤害，前方射程仍为 4 格，伤害仍为 10 点。
