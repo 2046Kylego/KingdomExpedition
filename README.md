@@ -2,18 +2,6 @@
 
 [下载 R59 完整版 / Download R59 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R59-2.5.4.zip) · [中文](#中文) · [English](#english)
 
-## R59 更新日志 · What's new
-
-**海拉阴兵**　修复阴兵弓手射出的箭命中后长期留在地面的问题。箭落定后会自动回收，普通弓手的箭不受影响。阴兵出场继续使用原版北欧召唤动画。
-
-**Hel’s warriors**　Arrows fired by ghost archers now disappear shortly after they land. Regular archers’ arrows are unaffected. Summoned warriors keep their original Norse Lands entrance animations.
-
-### 本包同时包含 R58 的分身武器更新 · Also included from R58
-
-阿尔弗雷德分身期间，按一次武器键，本体和分身会从各自的位置同时使用同一把武器。黄金剑、穿云弩、星象仪和震地巨锤都支持。每次合计消耗 1 枚金币，共用一次冷却。分身消失后恢复单人出招。
-
-While Alfred’s clone is active, one button press makes both riders attack from their own positions with the same weapon. This works with the Golden Sword, Skybreaker Crossbow, Astrolabe and Quake Hammer. The pair spends one coin and shares one cooldown. When the clone disappears, only the original rider attacks.
-
 ## 中文
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
