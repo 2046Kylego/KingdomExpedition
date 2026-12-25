@@ -1,5 +1,19 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R62 · 四向航图与全彩图鉴 / Four-way navigation and full-color icons
+
+**导航**　编年史用 Q / E 或左右肩键切换栏目。方向键和十字键在栏目内移动。编年史和出航航图都按画面位置选岛。从一岛连续向右会经过二-A、三-A，在二-A 向下即可到二-B。
+
+**岛屿与资源**　可前往和已到访的岛屿显示用途摘要、全彩图标和资源说明。未揭示的资源只显示类别与数量。图鉴同时展示昼夜马和日月战车的两种形态。「蓝狼」改名为「狼」，旧档同步显示新名称。
+
+**装备**　取消在原祭坛旁用 E、O 或手柄上一栏目键免费卸下神器或武器的操作。保留营地付费切换和人物、神器共用技能位的规则。
+
+**Navigation**　Switch Chronicle tabs with Q / E or the shoulder buttons. The arrows and D-pad now move within a tab. Both charts follow the islands’ positions. Press right twice from I to reach II-A and then III-A. Press down from II-A to reach II-B.
+
+**Islands and resources**　Reachable and visited islands show a short overview, full-color icons and item descriptions. Hidden resources show only categories and counts. The collection displays both forms of the day/night horse and the sun/moon chariot. Blue Wolf is now Wolf in new and existing saves.
+
+**Equipment**　E, O and the previous-tab controller button no longer unequip relics or weapons at their original altars. Paid swaps at camp still work. Relics and monarch abilities continue to share a slot.
+
 ## R61 · 黄金剑伤害与地面判定 / Golden Sword damage and ground hits
 
 **黄金剑**　每次命中的伤害从 10 点提高到 22 点。剑尖触地后 0.2 秒内，刚进入原攻击范围的地面目标也会受伤。对空判定仍持续到触地后 0.4 秒。每把剑每次挥击对同一目标只造成一次伤害。
