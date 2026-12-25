@@ -1,5 +1,47 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R67 · 赫尔墨斯钱袋与等级标记 / Hermes purse and level markers
+
+**钱袋外观**　未升级时保留原来的钱袋。奥林匹斯资源可用时，一级换成赫尔墨斯大钱袋，二级和三级在一级基础上分别加宽 20% 和 40%，高度不变。袋底边缘的一、二、三颗金钻代表当前等级。没有相应资源时，继续放大原钱袋。
+
+**货币显示**　切换钱袋后会刷新袋内的金币和宝石，修复余额正确但画面少显示货币的问题。
+
+**Purse appearance**　Level 0 keeps your original purse. With Call of Olympus resources available, level 1 equips the Hermes purse. Levels 2 and 3 make it 20% and 40% wider than level 1 at the same height. One, two or three gold diamonds along the bottom edge show your level. If the Hermes purse is unavailable, your original purse expands instead.
+
+**Currency display**　Switching purses now refreshes the coins and gems inside, fixing a mismatch between the visible contents and your balance.
+
+## R66 · 钱袋扩容 / Purse capacity
+
+**容量**　移除副袋，金币和宝石都放在同一个钱袋里，大小保持不变。三级累计容量加成从 +5 / +10 / +20 调整为 **+10 / +20 / +30**。已有远征保留升级等级，读档后应用新数值。实际溢出仍由游戏的碰撞机制决定。
+
+**Capacity**　The side pouch is gone. Coins and gems keep their original size and share one larger purse. Total bonuses at levels 1–3 increased from +5 / +10 / +20 to **+10 / +20 / +30**. Existing expeditions keep their upgrade levels and receive the new bonuses on load. In-game physics still determines when coins spill.
+
+## R65 · 同岛再次召唤分身 / Summoning clones again on the same island
+
+**分身与解放提示**　修复拥有共鸣时，分身退场、冷却结束后仍可能无法在同一座岛再次召唤的问题。岛屿解放卷轴精简为山体门、解放结果与奖励。
+
+**Clones and liberation notices**　Fixed an issue where Alfred could remain unable to summon another clone on the same island after the previous clone disappeared and the cooldown expired with Resonance equipped. The liberation scroll now shows just the cliff portal, the result and the reward.
+
+## R64 · 分身共鸣与岛屿解放 / Clone Resonance and island liberation
+
+**共鸣**　每次分身出现时判定一次共鸣。触发后，分身退场时恢复召唤并点亮火把提示。未触发时按原有冷却时间恢复。
+
+**解放奖励**　摧毁山体门后，独立卷轴会显示每位君主获得的 1 点升级奖励。即使本岛三项任务已经完成，仍可领取一次。回访不会重复发放。
+
+**Resonance**　Each summon rolls for Resonance once when the clone appears. If it triggers, the ability becomes ready and the torch lights up when the clone disappears. Otherwise, the usual cooldown applies.
+
+**Liberation reward**　A separate scroll now shows the 1 upgrade point each monarch earns for destroying the cliff portal. This reward is available even after completing all three island missions. Revisiting the island does not award it again.
+
+## R63 · 岛屿资源分布 / Island resource distribution
+
+**资源抽取**　新远征按坐骑、隐士、雕像、神器与角色能力、角色武器五类抽取。神器和角色能力共用一类，同类中符合条件的候选机会相同。保留第四岛神器保底、每岛最多一位角色和同一路线资源去重规则。
+
+**五岛分布**　重新调整各岛的资源数量和类别权重。第一至第五岛分别偏向坐骑、武器、雕像、神器与角色能力、隐士。五岛标准资源价值预算依次为 10、12、15、18、20 点，第三岛允许 13 至 16 点。
+
+**Resource selection**　New expeditions draw from five categories. Mounts, hermits, statues and weapons each have their own pool. Relics and monarch abilities share the fifth. Eligible options within a pool have equal odds. The fourth island retains its guaranteed relic, each island allows at most one monarch, and resources cannot repeat along the same route.
+
+**Island distribution**　Resource counts and category weights have changed. Islands I through V favor mounts, weapons, statues, relics or monarch abilities, and hermits respectively. Standard resource budgets are 10, 12, 15, 18 and 20 points. Island III allows 13 to 16 points.
+
 ## R62 · 四向航图与全彩图鉴 / Four-way navigation and full-color icons
 
 **导航**　编年史用 Q / E 或左右肩键切换栏目。方向键和十字键在栏目内移动。编年史和出航航图都按画面位置选岛。从一岛连续向右会经过二-A、三-A，在二-A 向下即可到二-B。
