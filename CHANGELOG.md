@@ -1,5 +1,11 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R68 · Steam 启动检测 / Steam startup detection
+
+启动时先在当前 Windows 会话中查找 Steam，未找到时再通过 Windows 会话服务复核。最多检查 5 轮，间隔半秒。仍未检测到时退出，不自动选择存档。若再次弹窗，请提供游戏目录下的 KingdomExpedition/Startup-R68.log 和 BepInEx/LogOutput.log。
+
+The mod checks for Steam in your Windows session and uses Windows Terminal Services as a fallback. It tries up to five times, half a second apart. If detection still fails, the game exits without selecting a save profile. If the warning returns, please share KingdomExpedition/Startup-R68.log and BepInEx/LogOutput.log.
+
 ## R67 · 赫尔墨斯钱袋与等级标记 / Hermes purse and level markers
 
 **钱袋外观**　未升级时保留原来的钱袋。奥林匹斯资源可用时，一级换成赫尔墨斯大钱袋，二级和三级在一级基础上分别加宽 20% 和 40%，高度不变。袋底边缘的一、二、三颗金钻代表当前等级。没有相应资源时，继续放大原钱袋。
