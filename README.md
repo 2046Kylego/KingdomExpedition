@@ -2,6 +2,10 @@
 
 [下载 R67 完整版 / Download R67 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R67-2.5.4.zip) · [中文](#中文) · [English](#english)
 
+[离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
+
+**Full 完整包要解压，离线运行库保留 ZIP 原样。** Extract the Full package. Keep the optional library ZIP intact.
+
 ## 中文
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
@@ -11,13 +15,27 @@
 ### 安装与开局
 
 1. 需要 Steam 版游戏和相应 DLC。退出游戏，备份原版和远征存档。
-2. **首次安装**时，将完整包解压到 `KingdomTwoCrowns.exe` 所在目录。首次启动需要联网，可能要等几分钟。已有加载器时请勿直接覆盖。
+2. **首次安装**时，右键 Steam 库里的游戏 → 管理 → 浏览本地文件。把上方 **Full** 包放到这里，右键选「解压到当前文件夹」，取消「新建同名文件夹」。也可以打开压缩包，把里面的全部文件和文件夹一起拖进来。已有其他加载器时请勿直接覆盖。
+   - 检查 `KingdomTwoCrowns.exe` 旁边能直接看到 `BepInEx`、`dotnet` 和 `winhttp.dll`。如果只看到一个 Full 文件夹，打开它，把里面的内容全部移到游戏目录。
+   - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
 5. 选择远征后，确认 `KingdomExpedition/Startup-R67.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
-**操作**　Tab 打开王国编年史。手柄同时按下左右摇杆打开，由一号玩家操作。用 Q / E 或左右肩键 LB / RB（L1 / R1）切换栏目。方向键或十字键在栏目内移动。航图上左右换列，上下换岛，按回车、空格或 A / × 确认。
+### 首次启动与离线补丁
+
+首次启动会联网下载运行库并生成文件，可能需要几分钟。已经能玩的可以跳过。若黑框提到 `6000.3.8.zip` 并报 `End of Central Directory record could not be found`，加载器读到了无效的 ZIP。它会重复使用同名文件，单纯重启可能仍然失败。
+
+1. 退出游戏。确认黑框显示 Unity **6000.3.8f1** 或请求 **6000.3.8.zip**。其他版本请勿改名套用。
+2. 下载页首离线运行库，**不要解压**。打开游戏目录下的 `BepInEx`，没有 `unity-libs` 就新建。把旧的同名 ZIP 移到别处备份，再放入新文件。也可在第一次启动前放好，跳过这次下载。
+3. 检查路径为 `BepInEx/unity-libs/6000.3.8.zip`，去掉下载器加的 `(1)`。从 Steam 重启，按上面的第 4–6 步开局。
+
+仍有问题请提供游戏和 MOD 版本、`BepInEx/LogOutput.log` 第一处错误附近的几行，遮住个人信息。若进岛后才报错，先备份存档并保留启动日志，离线补丁只处理运行库下载问题。
+
+### 操作
+
+　Tab 打开王国编年史。手柄同时按下左右摇杆打开，由一号玩家操作。用 Q / E 或左右肩键 LB / RB（L1 / R1）切换栏目。方向键或十字键在栏目内移动。航图上左右换列，上下换岛，按回车、空格或 A / × 确认。
 
 两位玩家分别按 F / L 使用武器，W / U 使用神器。手柄武器键为 X / □，神器键为 Y / △。
 
@@ -30,13 +48,27 @@ Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playa
 ### Installation and first launch
 
 1. You need the Steam game and any applicable DLC. Close the game and back up both save profiles.
-2. **Clean install** — Extract the full ZIP beside `KingdomTwoCrowns.exe`. The first launch requires internet access and may take a few minutes. Do not overwrite an existing mod loader.
+2. **Clean install** — Right-click the game in Steam → Manage → Browse local files. Put the **Full** ZIP here and choose **Extract Here**. Disable automatic subfolder creation. Alternatively, open the ZIP and drag all its contents into this directory. Do not overwrite another loader.
+   - Check that `BepInEx`, `dotnet` and `winhttp.dll` sit beside `KingdomTwoCrowns.exe`. If you see a Full folder instead, move everything inside it up to the game directory.
+   - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
 5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R67.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
-**Controls** — Press Tab or click both sticks to open the Royal Chronicle. Player 1 controls it in co-op. Switch tabs with Q / E or LB / RB (L1 / R1). Use the arrow keys or D-pad within each tab. On the chart, move left or right between columns and up or down within a column. Confirm with Enter, Space or A / ×.
+### First launch and offline libraries
+
+Allow a few minutes for the first download and file generation. Skip this section if the mod works. If the console reports `End of Central Directory record could not be found` for `6000.3.8.zip`, the loader found an invalid ZIP and may reuse it on every launch.
+
+1. Close the game. Check for Unity **6000.3.8f1** or a request for **6000.3.8.zip**. Do not rename it to match a different version.
+2. Download the offline libraries above. **Keep the ZIP intact.** Create `unity-libs` inside `BepInEx` if needed. Move the old ZIP elsewhere as a backup and put the new one in its place. You can also do this before first launch to skip the library download.
+3. Check the exact path, `BepInEx/unity-libs/6000.3.8.zip`. Remove any suffix such as `(1)`. Relaunch from Steam and follow steps 4–6 above.
+
+If it still fails, share the game and mod versions and the first error from `BepInEx/LogOutput.log` with personal details hidden. For errors after entering an island, back up your saves and keep the startup log. This patch only supplies the Unity libraries.
+
+### Controls
+
+Press Tab or click both sticks to open the Royal Chronicle. Player 1 controls it in co-op. Switch tabs with Q / E or LB / RB (L1 / R1). Use the arrow keys or D-pad within each tab. On the chart, move left or right between columns and up or down within a column. Confirm with Enter, Space or A / ×.
 
 P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / □ for weapons and Y / △ for relics.
 
