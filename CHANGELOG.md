@@ -1,5 +1,11 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R70 · 启动与存档选择 / Startup and save selection
+
+移除模组对 Steam 进程的检测和等待，避免已打开 Steam 时仍被拦截。请继续从 Steam 库启动。每次启动都需要选择存档，若游戏自动重启，请在新窗口重新选择。远征存档隔离和目录验证保持不变。
+
+Removed the mod’s Steam process check and retry delay to prevent false warnings from blocking startup. Launch from your Steam library as usual. Choose a save profile on each launch, including after an automatic restart. Expedition save isolation and folder verification are unchanged.
+
 ## R69 · 弓手、地狱犬充能与君主技能 / Archers, Cerberus charges and ruler abilities
 
 - 补齐弓手与召唤阴兵缺少的弹药对象池，修复地狱犬召出的远程兵有射击动作却发不出弹丸的问题。
