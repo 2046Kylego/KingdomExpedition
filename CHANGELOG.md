@@ -1,5 +1,13 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R71 · 阿尔弗雷德的分身坐骑 / Alfred’s clone mounts
+
+- 修复狮鹫、狼、地狱犬等坐骑召出普通马分身的问题。分身跟随本体的坐骑外观、朝向和动画帧，保留原有受击与退场机制。
+- 修复经典战役中按类型查找加米金或二号玩家的雄鹿时可能退回普通马的问题。
+
+- Alfred’s clone now mirrors the current mount’s appearance, direction and animation frames, including griffins, wolves and Cerberus. Its damage handling and lifetime are unchanged.
+- Fixed a lookup that could replace Gamigin or the second player's stag with a regular horse in the classic campaign.
+
 ## R70 · 启动与存档选择 / Startup and save selection
 
 移除模组对 Steam 进程的检测和等待，避免已打开 Steam 时仍被拦截。请继续从 Steam 库启动。每次启动都需要选择存档，若游戏自动重启，请在新窗口重新选择。远征存档隔离和目录验证保持不变。
