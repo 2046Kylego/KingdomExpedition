@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R68 完整版 / Download R68 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R68-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R69 完整版 / Download R69 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R69-2.5.4.zip) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -20,7 +20,7 @@
    - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
-5. 选择远征后，确认 `KingdomExpedition/Startup-R68.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+5. 选择远征后，确认 `KingdomExpedition/Startup-R69.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
 ### 首次启动与离线补丁
@@ -53,7 +53,7 @@ Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playa
    - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
-5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R68.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R69.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
 ### First launch and offline libraries
@@ -74,4 +74,4 @@ P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / �
 
 ---
 
-Steam 2.5.4 为构建基线，R68 尚未在该版本实机验收。R68 targets Steam 2.5.4. Playtesting on that version is still pending.
+Steam 2.5.4 为构建基线，R69 尚未在该版本实机验收。R69 targets Steam 2.5.4. Playtesting on that version is still pending.

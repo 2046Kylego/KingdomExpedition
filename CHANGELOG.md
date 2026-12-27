@@ -1,5 +1,17 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R69 · 弓手、地狱犬充能与君主技能 / Archers, Cerberus charges and ruler abilities
+
+- 补齐弓手与召唤阴兵缺少的弹药对象池，修复地狱犬召出的远程兵有射击动作却发不出弹丸的问题。
+- 取得额外充能后，地狱犬每次召唤只消耗一格。阴兵退场不再额外扣除充能或延长冷却。
+- 修复战斗鼓舞、蝙蝠变身和分身在冷却结束后仍可能被恢复动画锁住的问题。未点冷却升级或共鸣时同样生效。
+- 同种神器重新生成时，新实例可以接续本玩家的冷却。保留洛基法杖的变身与还原规则，武器数值、费用和按键不变。
+
+- Restored missing projectile pools for archers and summoned troops, including regular and flaming shots from Cerberus’s ranged units.
+- With the extra charge unlocked, each Cerberus summon spends one charge. Dismissing the troops no longer consumes another charge or restarts the timer.
+- Fixed a recovery animation that could leave Zangetsu, Gebel or Alfred unable to cast again after cooldown, even without cooldown upgrades or Resonance.
+- Rebuilt relics can resume the correct player’s cooldown. Loki’s transformation rules, weapon stats, costs and controls are unchanged.
+
 ## R68 · Steam 启动检测 / Steam startup detection
 
 启动时先在当前 Windows 会话中查找 Steam，未找到时再通过 Windows 会话服务复核。最多检查 5 轮，间隔半秒。仍未检测到时退出，不自动选择存档。若再次弹窗，请提供游戏目录下的 KingdomExpedition/Startup-R68.log 和 BepInEx/LogOutput.log。
