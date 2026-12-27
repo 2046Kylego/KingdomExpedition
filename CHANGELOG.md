@@ -1,5 +1,18 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R75 · 登岛恢复与功能隔离 / Island recovery and independent features
+
+- 出航前保存快照，抵达目标岛后才结算升级。回到走过的岛时，按原版岛位与世界种子重新关联，保留已探索路线、升级、资源和任务记录。
+- 修复部分登岛异常会让整场远征停止的问题。单项功能出错时，其他功能继续运行。分支不明确时不会替玩家选择，存档隔离失效仍会请求退出。
+
+- The mod saves a snapshot before sailing and applies upgrades on arrival. Returning to a known island reconnects it using the game’s island and world seed, retaining the route, upgrades, resources and quest history.
+- Individual feature errors no longer suspend the entire expedition. The mod will not guess an ambiguous branch. It still requests an exit if it cannot isolate saves.
+
+## R72–R74 · 旧档与本地双人 / Existing saves and local co-op
+
+- 增加出航备份核验、丢冠继位恢复和远征入口重试。修复双人钱袋升级影响另一位玩家的问题。
+- Added departure backup checks, succession recovery after crown loss and a retry for the Expedition menu entry. Fixed purse upgrades affecting the other player.
+
 ## R71 · 阿尔弗雷德的分身坐骑 / Alfred’s clone mounts
 
 - 修复狮鹫、狼、地狱犬等坐骑召出普通马分身的问题。分身跟随本体的坐骑外观、朝向和动画帧，保留原有受击与退场机制。
