@@ -27,7 +27,7 @@
 5. 选择远征后，确认 `KingdomExpedition/Startup-R79.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
-**旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。出航前会保存快照。若当前分支或种子无法确认，已生效升级仍可用，航图、岛屿任务和远征写入会暂缓。请保留存档和日志，避免反复覆盖。详见[更新日志](CHANGELOG.md)。
+**旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。出航前会保存快照。若当前分支或种子无法确认，已生效升级仍可用，航图、岛屿任务和远征写入会暂缓。请保留存档和日志，避免反复覆盖。
 
 ### 首次启动与离线补丁
 
@@ -66,7 +66,7 @@ Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playa
 5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R79.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
-**Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. A snapshot is saved before sailing. If the branch or world seed cannot be verified, existing upgrades stay active while the sailing chart, island tasks and Expedition writes pause. Keep your saves and logs. See the [changelog](CHANGELOG.md).
+**Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. A snapshot is saved before sailing. If the branch or world seed cannot be verified, existing upgrades stay active while the sailing chart, island tasks and Expedition writes pause. Keep your saves and logs.
 
 ### First launch and offline libraries
 
