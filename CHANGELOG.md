@@ -3,26 +3,26 @@
 ## R78 · 航线与资源 / Routes and resources
 
 - 新开远征按实际可用的资源分配十座岛。每座岛至少有两类资源，越往后资源数量持平或增加。无 DLC 也能玩，老档沿用原来的地图。
-- 每条五岛航线都不会重复投放同一项资源。分岔两边各有独占资源，错过的要留到失落群岛再补。
+- 每条五岛航线都不会重复投放同一项资源。分岔两边各有独占资源，错过的要留到腐化群岛再补。
 - 最迟第二岛能遇到坐骑，连续两座岛不会都没有坐骑。神器与武器可用时，前两岛也会各出现至少一种。钻石仍需自己规划。
 - 升级菜单上下切换升级项，左右切换底部按钮。
 
 - New expeditions build ten islands from the content available in your game, including base-game-only setups. Each island offers at least two categories. Resource counts stay level or grow as you sail. Existing campaigns keep their maps.
-- Each five-island route has no repeat resources. Each side of a fork has exclusive finds. Return for the ones you skipped in The Lost Isles.
+- Each five-island route has no repeat resources. Each side of a fork has exclusive finds. Return for the ones you skipped in The Corrupted Isles.
 - Find a mount by island two, with no two consecutive islands lacking a mount. When relics and weapons are available, both appear within the first two islands. Plan your gem spending.
 - In the upgrade menu, move up or down through upgrades and left or right between the bottom buttons.
 
-## R76–R77 · 远征难度与失落群岛 / Expedition tiers and The Lost Isles
+## R76–R77 · 远征难度与腐化群岛 / Expedition tiers and The Corrupted Isles
 
 - 新增远征Ⅰ～Ⅴ。开局前三天不提前出怪进度，第 21 天起全额生效。通关当前档后解锁下一档。
 - 从远征Ⅱ开始，普通夜袭和血月采用北欧配置，另有贪婪骑士和弓手参战。拆门反击采用奥林匹斯配置。完整组合需要北欧与奥林匹斯两个 DLC。修复粉碎者提前撤退的问题。
 - 远征Ⅲ农田基础产量减半。远征Ⅳ昼短夜长，夜袭敌人延迟两个游戏小时撤退。远征Ⅴ第 15 天迎来首个血月，前八年每八天一次。两侧仍有威胁时同时进攻，次夜照常出兵。
-- 解放首章五座岛后，可选择开启第二章「失落群岛」，探索另外五座岛。岛屿拥有各自的祝福或负面效果，解放可清除负面效果。
+- 解放首章五座岛后，可选择开启第二章「腐化群岛」，探索另外五座岛。岛屿拥有各自的祝福或负面效果，解放可清除负面效果。
 
 - Five new difficulty tiers unlock in order, starting with Expedition I. The wave progression bonus starts on day 4 and reaches full strength on day 21.
 - From Expedition II, regular raids and Blood Moons use Norse Lands waves with extra Greed Knights and archers. Portal retaliation uses Call of Olympus waves. Both DLCs are required for the full mix. Fixed Crushers retreating too early.
 - Expedition III halves base farm yields. Expedition IV shortens days, lengthens nights and delays the dawn retreat by two in-game hours. Expedition V brings Blood Moons every eight days from day 15 through year eight. Both sides attack when active, with no recovery night.
-- Liberate the first five islands to unlock an optional second chapter, The Lost Isles, with five more islands. Islands can have blessings and penalties. Liberation removes penalties.
+- Liberate the first five islands to unlock an optional second chapter, The Corrupted Isles, with five more islands. Islands can have blessings and penalties. Liberation removes penalties.
 
 ## R75 · 登岛恢复与功能隔离 / Island recovery and independent features
 

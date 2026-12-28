@@ -10,9 +10,9 @@
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
 
-**新档资源**　每条五岛航线上的资源不重复。分岔时，两座岛可能有共同资源。只在另一座岛出现的资源，要等进入失落群岛才能补。旧档保留原来的资源分布。
+**新档资源**　每条五岛航线上的资源不重复。分岔时，两座岛可能有共同资源。只在另一座岛出现的资源，要等进入腐化群岛才能补。旧档保留原来的资源分布。
 
-**远征Ⅰ～Ⅴ**　新建战役时，在难度栏从「诅咒」向右切换。远征Ⅰ直接开放，通关后依次解锁下一档。旧战役保留原有难度和波次规则。解放首章五座岛后，可从航图继续前往「失落群岛」。
+**远征Ⅰ～Ⅴ**　新建战役时，在难度栏从「诅咒」向右切换。远征Ⅰ直接开放，通关后依次解锁下一档。旧战役保留原有难度和波次规则。解放首章五座岛后，可从航图继续前往「腐化群岛」。
 
 **切换语言**　按 **Tab → 设置 → 语言 / Language**，按确认键循环选择「跟随游戏」「简体中文」或「English」。立即生效并自动保存。默认跟随游戏，中文显示简体中文，其他语言显示英文。缺少中文字体时使用英文。启动存档提示始终为双语。
 
@@ -49,9 +49,9 @@
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
 
-**New campaigns**　Each resource appears at most once along your five-island route. Two options can share some resources. Anything exclusive to the island you skip will have to wait until The Lost Isles. Existing campaigns keep their original layouts.
+**New campaigns**　Each resource appears at most once along your five-island route. Two options can share some resources. Anything exclusive to the island you skip will have to wait until The Corrupted Isles. Existing campaigns keep their original layouts.
 
-**Expedition I–V**　Start a new campaign and move right from Cursed on the difficulty screen. Expedition I is available immediately. Clear each tier to unlock the next. Existing campaigns keep their difficulty and wave rules. After liberating the first five islands, open the chart to continue to The Lost Isles.
+**Expedition I–V**　Start a new campaign and move right from Cursed on the difficulty screen. Expedition I is available immediately. Clear each tier to unlock the next. Existing campaigns keep their difficulty and wave rules. After liberating the first five islands, open the chart to continue to The Corrupted Isles.
 
 **Language** — Press **Tab → Settings → 语言 / Language**. Press Confirm to cycle through Auto, 简体中文 and English. Changes apply immediately and are saved automatically. Auto uses Simplified Chinese for Chinese game languages and English otherwise. Without a supported Chinese font, the mod uses English. The startup save prompt always shows both languages.
 
