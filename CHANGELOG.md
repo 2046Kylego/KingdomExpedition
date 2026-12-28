@@ -1,5 +1,10 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R79 · 远征风格卡 / Expedition campaign card
+
+- 新版风格卡描绘向腐化群岛进发的帆船。中文署名为「2046的纽约」，英文署名为「KyleSince2046」。已有存档和玩法保持不变。
+- The new campaign card shows a ship sailing toward the Corrupted Isles. The credit reads “KyleSince2046” in English and “2046的纽约” in Chinese. Saves and gameplay are unchanged.
+
 ## R78 · 航线与资源 / Routes and resources
 
 - 新开远征按实际可用的资源分配十座岛。每座岛至少有两类资源，越往后资源数量持平或增加。无 DLC 也能玩，老档沿用原来的地图。
