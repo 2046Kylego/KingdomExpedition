@@ -1,5 +1,17 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R76–R77 · 远征难度与失落群岛 / Expedition tiers and The Lost Isles
+
+- 新增远征Ⅰ～Ⅴ。开局前三天不提前出怪进度，第 21 天起全额生效。通关当前档后解锁下一档。
+- 从远征Ⅱ开始，普通夜袭和血月采用北欧配置，另有贪婪骑士和弓手参战。拆门反击采用奥林匹斯配置。完整组合需要北欧与奥林匹斯两个 DLC。修复粉碎者提前撤退的问题。
+- 远征Ⅲ农田基础产量减半。远征Ⅳ昼短夜长，夜袭敌人延迟两个游戏小时撤退。远征Ⅴ第 15 天迎来首个血月，前八年每八天一次。两侧仍有威胁时同时进攻，次夜照常出兵。
+- 解放首章五座岛后，可选择开启第二章「失落群岛」，探索另外五座岛。岛屿拥有各自的祝福或负面效果，解放可清除负面效果。
+
+- Five new difficulty tiers unlock in order, starting with Expedition I. The wave progression bonus starts on day 4 and reaches full strength on day 21.
+- From Expedition II, regular raids and Blood Moons use Norse Lands waves with extra Greed Knights and archers. Portal retaliation uses Call of Olympus waves. Both DLCs are required for the full mix. Fixed Crushers retreating too early.
+- Expedition III halves base farm yields. Expedition IV shortens days, lengthens nights and delays the dawn retreat by two in-game hours. Expedition V brings Blood Moons every eight days from day 15 through year eight. Both sides attack when active, with no recovery night.
+- Liberate the first five islands to unlock an optional second chapter, The Lost Isles, with five more islands. Islands can have blessings and penalties. Liberation removes penalties.
+
 ## R75 · 登岛恢复与功能隔离 / Island recovery and independent features
 
 - 出航前保存快照，抵达目标岛后才结算升级。回到走过的岛时，按原版岛位与世界种子重新关联，保留已探索路线、升级、资源和任务记录。
