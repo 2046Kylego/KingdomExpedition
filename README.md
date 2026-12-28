@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R77 完整版 / Download R77 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R77-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R78 完整版 / Download R78 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R78-2.5.4.zip) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -10,19 +10,21 @@
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
 
+**新档资源**　每条五岛航线上的资源不重复。分岔时，两座岛可能有共同资源。只在另一座岛出现的资源，要等进入失落群岛才能补。旧档保留原来的资源分布。
+
 **远征Ⅰ～Ⅴ**　新建战役时，在难度栏从「诅咒」向右切换。远征Ⅰ直接开放，通关后依次解锁下一档。旧战役保留原有难度和波次规则。解放首章五座岛后，可从航图继续前往「失落群岛」。
 
 **切换语言**　按 **Tab → 设置 → 语言 / Language**，按确认键循环选择「跟随游戏」「简体中文」或「English」。立即生效并自动保存。默认跟随游戏，中文显示简体中文，其他语言显示英文。缺少中文字体时使用英文。启动存档提示始终为双语。
 
 ### 安装与开局
 
-1. 需要 Steam 版游戏和相应 DLC。退出游戏，备份原版和远征存档。
+1. 需要 Steam 版游戏。无 DLC 也可远征，扩展内容需要对应 DLC。退出游戏，备份原版和远征存档。
 2. **首次安装**时，右键 Steam 库里的游戏 → 管理 → 浏览本地文件。把上方 **Full** 包放到这里，右键选「解压到当前文件夹」，取消「新建同名文件夹」。也可以打开压缩包，把里面的全部文件和文件夹一起拖进来。已有其他加载器时请勿直接覆盖。
    - 检查 `KingdomTwoCrowns.exe` 旁边能直接看到 `BepInEx`、`dotnet` 和 `winhttp.dll`。如果只看到一个 Full 文件夹，打开它，把里面的内容全部移到游戏目录。
    - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
-5. 选择远征后，确认 `KingdomExpedition/Startup-R77.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+5. 选择远征后，确认 `KingdomExpedition/Startup-R78.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
 **旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。出航前会保存快照。若当前分支或种子无法确认，已生效升级仍可用，航图、岛屿任务和远征写入会暂缓。请保留存档和日志，避免反复覆盖。详见[更新日志](CHANGELOG.md)。
@@ -47,19 +49,21 @@
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
 
+**New campaigns**　Each resource appears at most once along your five-island route. Two options can share some resources. Anything exclusive to the island you skip will have to wait until The Lost Isles. Existing campaigns keep their original layouts.
+
 **Expedition I–V**　Start a new campaign and move right from Cursed on the difficulty screen. Expedition I is available immediately. Clear each tier to unlock the next. Existing campaigns keep their difficulty and wave rules. After liberating the first five islands, open the chart to continue to The Lost Isles.
 
 **Language** — Press **Tab → Settings → 语言 / Language**. Press Confirm to cycle through Auto, 简体中文 and English. Changes apply immediately and are saved automatically. Auto uses Simplified Chinese for Chinese game languages and English otherwise. Without a supported Chinese font, the mod uses English. The startup save prompt always shows both languages.
 
 ### Installation and first launch
 
-1. You need the Steam game and any applicable DLC. Close the game and back up both save profiles.
+1. You need the Steam game. DLC is optional and adds its own content. Close the game and back up both save profiles.
 2. **Clean install** — Right-click the game in Steam → Manage → Browse local files. Put the **Full** ZIP here and choose **Extract Here**. Disable automatic subfolder creation. Alternatively, open the ZIP and drag all its contents into this directory. Do not overwrite another loader.
    - Check that `BepInEx`, `dotnet` and `winhttp.dll` sit beside `KingdomTwoCrowns.exe`. If you see a Full folder instead, move everything inside it up to the game directory.
    - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
-5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R77.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R78.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
 **Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. A snapshot is saved before sailing. If the branch or world seed cannot be verified, existing upgrades stay active while the sailing chart, island tasks and Expedition writes pause. Keep your saves and logs. See the [changelog](CHANGELOG.md).
@@ -82,4 +86,4 @@ P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / �
 
 ---
 
-Steam 2.5.4 为构建基线，R77 尚未在该版本实机验收。R77 targets Steam 2.5.4. Playtesting on that version is still pending.
+Steam 2.5.4 为构建基线，R78 尚未在该版本实机验收。R78 targets Steam 2.5.4. Playtesting on that version is still pending.

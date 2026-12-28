@@ -1,5 +1,17 @@
 # 群岛远征更新日志 · Kingdom Expedition Changelog
 
+## R78 · 航线与资源 / Routes and resources
+
+- 新开远征按实际可用的资源分配十座岛。每座岛至少有两类资源，越往后资源数量持平或增加。无 DLC 也能玩，老档沿用原来的地图。
+- 每条五岛航线都不会重复投放同一项资源。分岔两边各有独占资源，错过的要留到失落群岛再补。
+- 最迟第二岛能遇到坐骑，连续两座岛不会都没有坐骑。神器与武器可用时，前两岛也会各出现至少一种。钻石仍需自己规划。
+- 升级菜单上下切换升级项，左右切换底部按钮。
+
+- New expeditions build ten islands from the content available in your game, including base-game-only setups. Each island offers at least two categories. Resource counts stay level or grow as you sail. Existing campaigns keep their maps.
+- Each five-island route has no repeat resources. Each side of a fork has exclusive finds. Return for the ones you skipped in The Lost Isles.
+- Find a mount by island two, with no two consecutive islands lacking a mount. When relics and weapons are available, both appear within the first two islands. Plan your gem spending.
+- In the upgrade menu, move up or down through upgrades and left or right between the bottom buttons.
+
 ## R76–R77 · 远征难度与失落群岛 / Expedition tiers and The Lost Isles
 
 - 新增远征Ⅰ～Ⅴ。开局前三天不提前出怪进度，第 21 天起全额生效。通关当前档后解锁下一档。
