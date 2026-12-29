@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R84 完整版 / Download R84 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R84-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R85 完整版 / Download R85 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R85-2.5.4.zip) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -9,6 +9,8 @@
 ## 中文
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
+
+**R85 远征任务**　新档从 29 项任务中抽取 15 项。新增「马不停蹄」「灯塔精神病院」「面包会有的」「不虚此行」「动物之友」「想致富，先撸树」。骑行里程由双人合计，天涯海角需要在同一游戏日到达两端。旧档沿用原任务表。
 
 **R84 新天赋**　新远征增加归心似箭、致命节奏、Kingdom One Crown、血月狂欢、开门红、日进斗金、赏金猎人和灵活待业。Kingdom One Crown 仅在双人出航时出现。旧档保留原天赋池。
 
@@ -28,7 +30,7 @@
    - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
-5. 选择远征后，确认 `KingdomExpedition/Startup-R84.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+5. 选择远征后，确认 `KingdomExpedition/Startup-R85.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
 **旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。出航前会保存快照。若当前分支或种子无法确认，已生效升级仍可用，航图、岛屿任务和远征写入会暂缓。请保留存档和日志，避免反复覆盖。
@@ -55,6 +57,8 @@
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
 
+**R85 missions**　New expeditions draw 15 missions from a pool of 29. Ride 3,000 m, build an iron lighthouse, attract 10 vagrants to a bakery, unlock every special resource on one island, earn 36 hunting coins in a day or fell 50 trees. Co-op riders share distance. End to End now requires both shores in one day. Existing runs keep their mission list.
+
 **R84 talents**　New runs add Homeward Bound, Deadly Rhythm, Kingdom One Crown, Blood Moon Frenzy, Head Start, Daily Fortune, Bounty Hunter and Between Jobs. Kingdom One Crown appears only in local co-op. Existing saves keep their original talent pool.
 
 Head Start drops 10 coins on first arrival at each new island. Daily Fortune drops 2/3/4 coins at dawn. Bounty Hunter pays 1 coin per 30/25/20 enemies killed overnight, capped at 8/12/15 coins per night. Pick up the drops and check the shared totals under **Tab → Growth**.
@@ -73,7 +77,7 @@ Head Start drops 10 coins on first arrival at each new island. Daily Fortune dro
    - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
-5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R84.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R85.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
 **Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. A snapshot is saved before sailing. If the branch or world seed cannot be verified, existing upgrades stay active while the sailing chart, island tasks and Expedition writes pause. Keep your saves and logs.
@@ -98,4 +102,4 @@ P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / �
 
 ---
 
-Steam 2.5.4 为构建基线，R84 尚未在该版本实机验收。 R84 targets Steam 2.5.4. Playtesting on that version is still pending.
+Steam 2.5.4 为构建基线，R85 尚未在该版本实机验收。 R85 targets Steam 2.5.4. Playtesting on that version is still pending.
