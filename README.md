@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R97 完整版 / Download R97 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R97-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R97 完整版 / Download R97 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R97-2.5.4.zip) · [近期更新](#近期更新) · [Recent updates](#recent-updates) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -10,23 +10,58 @@
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
 
-**R97 祭坛下也能长草**　武器、神器和君主切换祭坛不再阻挡草地蔓延。草丛和猎物仍按原版条件生成。
+### 近期更新
 
-**R93 检查更新**　按 Tab 打开编年史，在「设置」底部选择「检查更新」。主线路失败时会自动尝试 GitHub API。两条线路都无法连接时，仍可点击复制 QQ 群号 **625358819**。只在主动检查时查询版本，不自动安装。请退出游戏后按下方说明升级。
+**R97 · 祭坛与草地**
 
-本次还包含黄金剑逐目标命中闪光、王权震怒范围与音效调整，以及中英文金库提示。
+- 草地现在可以蔓延到武器、神器和君主切换祭坛下方。猎物的出现条件保持不变。
 
-**R88 首航修复**　修复了首岛出航时提前确认可能跳过远征选岛、登陆二岛后 Tab 仍显示在一岛的问题。单人和本地双人均适用。
+<details>
+<summary>查看 R84 至 R96 的更新</summary>
 
-**R87 狮鹫出场**　狮鹫在出生岛沿用经典外观，补充落地和骑乘前的显示恢复。其他岛屿仍可使用主题外观。
+**R96 · 海马滑行**
 
-**R86 战斗与钱袋修复**　四把武器都能打中成年野猪。黄金剑命中时迸出金色火星，震地巨锤在受击处激起蓝白冲击环。换骑后若狮鹫持续隐形，会尝试恢复显示。升级钱袋只扩大袋身和袋壁，金币与宝石保留原尺寸和碰撞大小。
+- 每升一级移速，海马的滑行速度上限提高 10%，满级共提高 30%。
+- 修复了在出航地图上按返回键时可能误关地图的问题。
 
-**R85 远征任务**　新档从 29 项任务中抽取 15 项。新增「马不停蹄」「灯塔精神病院」「面包会有的」「不虚此行」「动物之友」「想致富，先撸树」。骑行里程由双人合计，天涯海角需要在同一游戏日到达两端。旧档沿用原任务表。
+**R94 · 出航选岛**
 
-**R84 新天赋**　新远征增加归心似箭、致命节奏、Kingdom One Crown、血月狂欢、开门红、日进斗金、赏金猎人和灵活待业。Kingdom One Crown 仅在双人出航时出现。旧档保留原天赋池。
+- 选择目的地时，光标会自动跳过所在岛屿。仍可在编年史中查看本岛信息。
 
-首次登陆新岛时，开门红掉落 10 枚金币。日进斗金每天黎明掉落 2/3/4 枚。赏金猎人按每夜击杀结算，每 30/25/20 名敌人奖励 1 枚，每夜最多 8/12/15 枚。三项收益全档共享，记得拾取金币。按 Tab 打开「君主成长」可查看累计掉落。
+**R93 · 战斗与界面**
+
+- 黄金剑一击命中多个敌人时，每个敌人都会闪光。
+- 「王权震怒」的冲击波范围扩大，护盾会跟随君主移动，触发时新增音效。
+- 金库提示会跟随游戏内的语言设置。现在也可以在编年史中手动检查更新。
+
+**R88 · 首次出航**
+
+- 修复了过早确认可能跳过选岛，抵达第二座岛后航图仍显示在第一座岛的问题。
+
+**R87 · 狮鹫出场**
+
+- 狮鹫在出生岛恢复经典出场动画，其他岛屿仍可使用主题外观。
+
+**R86 · 武器与钱袋**
+
+- 四把武器现在都能击中成年野猪。黄金剑和震地巨锤新增命中特效。
+- 修复了换骑后狮鹫可能隐形的问题。扩容钱袋时，金币和宝石保持原有大小。
+
+**R85 · 远征任务**
+
+- 新增 6 项任务，包括骑行 3,000 米、建造铁制灯塔和砍倒 50 棵树。双人骑行里程合计。
+- 新远征从 29 项任务中随机抽取 15 项，旧档保留原任务表。
+
+**R84 · 天赋扩充**
+
+- 新增 8 个天赋，调整 6 个已有天赋。「开门红」在首次登上新岛时奖励金币，「赏金猎人」按每夜击杀数发放赏金。
+- 「Kingdom One Crown」仅在双人出航时出现。旧档保留原天赋池。
+
+</details>
+
+**检查更新**　按 Tab 打开编年史，选择「设置 → 检查更新」。检查不会自动安装更新。若无法连接，可复制 QQ 群号 **625358819**。请退出游戏后按下方说明升级。
+
+**天赋收益**　首次登陆新岛时，开门红掉落 10 枚金币。日进斗金每天黎明掉落 2/3/4 枚。赏金猎人按每夜击杀结算，每 30/25/20 名敌人奖励 1 枚，每夜最多 8/12/15 枚。三项收益全档共享，记得拾取金币。按 Tab 打开「君主成长」可查看累计掉落。
 
 **新档资源**　每条五岛航线上的资源不重复。分岔时，两座岛可能有共同资源。只在另一座岛出现的资源，要等进入腐化群岛才能补。旧档保留原来的资源分布。
 
@@ -69,23 +104,58 @@
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
 
-**R97 Grass under shrines**　Grass can now spread beneath weapon, relic and ruler swap shrines. Thickets and wildlife still follow the original spawning rules.
+### Recent updates
 
-**R93 update check**　Press Tab and choose **Settings → Check for updates** in the Chronicle. If the first request fails, the mod retries via the GitHub API. You can still copy QQ group **625358819** offline. Checks are manual. Exit the game and follow the upgrade instructions below to install an update.
+**R97 · Grass under shrines**
 
-This release also adds individual hit flashes for the Golden Sword, adjusts Royal Wrath's range and sound, and localizes vault notices.
+- Grass can now spread beneath weapon, relic and ruler swap shrines. Wildlife spawn conditions are unchanged.
 
-**R88 first voyage fix**　Confirming early could skip route selection and leave the chart showing Island I after landing on Island II. This fix applies to solo and local co-op campaigns.
+<details>
+<summary>View updates from R84 through R96</summary>
 
-**R87 griffin arrival**　Griffins keep their classic appearance on islands with a griffin spawn. Visibility recovery now covers landing and the time before mounting. Other islands retain their themed appearances.
+**R96 · Hippocampus glide**
 
-**R86 combat and purse fixes**　All four weapons can hit adult boars. Golden Sword hits add a bright slash and gold sparks. Hammer hits send out a blue-white shock ring. If a griffin stays invisible after mounting, the mod tries to restore it. Purse upgrades expand the bag and its walls while keeping coins, gems and their colliders at their original size.
+- Each movement speed upgrade raises the Hippocampus’s maximum glide speed by 10%, up to 30% at full level.
+- Fixed an issue where pressing Back could close the sailing chart unexpectedly.
 
-**R85 missions**　New expeditions draw 15 missions from a pool of 29. Ride 3,000 m, build an iron lighthouse, attract 10 vagrants to a bakery, unlock every special resource on one island, earn 36 hunting coins in a day or fell 50 trees. Co-op riders share distance. End to End now requires both shores in one day. Existing runs keep their mission list.
+**R94 · Island selection**
 
-**R84 talents**　New runs add Homeward Bound, Deadly Rhythm, Kingdom One Crown, Blood Moon Frenzy, Head Start, Daily Fortune, Bounty Hunter and Between Jobs. Kingdom One Crown appears only in local co-op. Existing saves keep their original talent pool.
+- The cursor skips your current island when you choose a destination. You can still inspect it in the Chronicle.
 
-Head Start drops 10 coins on first arrival at each new island. Daily Fortune drops 2/3/4 coins at dawn. Bounty Hunter pays 1 coin per 30/25/20 enemies killed overnight, capped at 8/12/15 coins per night. Pick up the drops and check the shared totals under **Tab → Growth**.
+**R93 · Combat and interface**
+
+- Each enemy struck by a single Golden Sword swing now flashes on impact.
+- Royal Wrath now sends out a wider shockwave. Its shield follows the monarch, and a new sound plays when it activates.
+- Vault notices follow your language setting. You can now check for updates in the Chronicle.
+
+**R88 · First voyage**
+
+- Fixed an issue where confirming early could skip route selection and leave the chart showing Island I after landing on Island II.
+
+**R87 · Griffin arrival**
+
+- Griffins use their classic arrival animation on their starting island. Other islands can still use themed appearances.
+
+**R86 · Weapons and purses**
+
+- All four weapons can now hit adult boars. The Golden Sword and Quake Hammer have new hit effects.
+- Fixed a visibility issue when switching to a griffin. Coins and gems now stay the same size when you upgrade your purse.
+
+**R85 · Expedition missions**
+
+- Six new missions include riding 3,000 m, building an iron lighthouse and felling 50 trees. Both riders contribute to the distance in co-op.
+- New expeditions draw 15 missions from a pool of 29. Existing runs keep their mission list.
+
+**R84 · Talents**
+
+- Added eight talents and adjusted six. Head Start rewards your first landing on each new island. Bounty Hunter pays for nightly kills.
+- Kingdom One Crown only appears when sailing in co-op. Existing runs keep their original talent pool.
+
+</details>
+
+**Check for updates**　Press Tab and choose **Settings → Check for updates** in the Chronicle. Checks are manual and never install updates automatically. If the connection fails, you can still copy QQ group **625358819**. Exit the game before upgrading.
+
+**Talent income**　Head Start drops 10 coins on first arrival at each new island. Daily Fortune drops 2/3/4 coins at dawn. Bounty Hunter pays 1 coin per 30/25/20 enemies killed overnight, capped at 8/12/15 coins per night. Pick up the drops and check the shared totals under **Tab → Growth**.
 
 **New campaigns**　Each resource appears at most once along your five-island route. Two options can share some resources. Anything exclusive to the island you skip will have to wait until The Corrupted Isles. Existing campaigns keep their original layouts.
 
