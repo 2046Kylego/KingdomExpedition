@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R96 完整版 / Download R96 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R96-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R97 完整版 / Download R97 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R97-2.5.4.zip) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -10,7 +10,7 @@
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
 
-**R96 海马加速**　移动速度每升一级，海马滑行速度上限提高 10%，满级提高 30%。朝同一方向移动时，松开再按奔跑键可继续加速。出航时会跳过本岛，并防止误按返回关闭航图。
+**R97 祭坛下也能长草**　武器、神器和君主切换祭坛不再阻挡草地蔓延。草丛和猎物仍按原版条件生成。
 
 **R93 检查更新**　按 Tab 打开编年史，在「设置」底部选择「检查更新」。主线路失败时会自动尝试 GitHub API。两条线路都无法连接时，仍可点击复制 QQ 群号 **625358819**。只在主动检查时查询版本，不自动安装。请退出游戏后按下方说明升级。
 
@@ -42,7 +42,7 @@
    - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
-5. 选择远征后，确认 `KingdomExpedition/Startup-R96.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+5. 选择远征后，确认 `KingdomExpedition/Startup-R97.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
 **旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。如果已经到二岛，航图却仍显示一岛，先重读原档。核验通过后会优先恢复首航快照。若缺少选择记录并出现补选提示，请按原路线选择「是」进入 II-A，或「否」进入 II-B。确认后自动备份并锁定路线，已有地块保持不变。选择「取消」仍能继续玩远征。分支待核对时，已生效升级保留，岛屿任务和远征记录写入暂缓。
@@ -69,7 +69,7 @@
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
 
-**R96 Hippocampus**　Each movement speed upgrade raises the glide speed cap by 10%, up to 30%. Keep moving in one direction and release and press sprint again to build speed. Sailing skips the current island and guards against accidentally closing the chart.
+**R97 Grass under shrines**　Grass can now spread beneath weapon, relic and ruler swap shrines. Thickets and wildlife still follow the original spawning rules.
 
 **R93 update check**　Press Tab and choose **Settings → Check for updates** in the Chronicle. If the first request fails, the mod retries via the GitHub API. You can still copy QQ group **625358819** offline. Checks are manual. Exit the game and follow the upgrade instructions below to install an update.
 
@@ -101,7 +101,7 @@ Head Start drops 10 coins on first arrival at each new island. Daily Fortune dro
    - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
-5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R96.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R97.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
 **Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. If you landed on Island II but the chart still shows Island I, reload your save. The mod checks for a matching first voyage snapshot. If prompted to restore your route, choose Yes for II-A or No for II-B. Confirmation backs up the record and locks the route. Existing terrain stays unchanged. Cancel to keep playing Expedition. Until the route is verified, existing upgrades remain active while island tasks and Expedition writes pause.
@@ -126,4 +126,4 @@ P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / �
 
 ---
 
-Steam 2.5.4 为构建基线，R96 尚未在该版本实机验收。 R96 targets Steam 2.5.4. Playtesting on that version is still pending.
+Steam 2.5.4 为构建基线，R97 尚未在该版本实机验收。 R97 targets Steam 2.5.4. Playtesting on that version is still pending.
