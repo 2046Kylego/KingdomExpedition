@@ -1,6 +1,6 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R87 完整版 / Download R87 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R87-2.5.4.zip) · [中文](#中文) · [English](#english)
+[下载 R88 完整版 / Download R88 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R88-2.5.4.zip) · [中文](#中文) · [English](#english)
 
 [离线运行库 / Offline Unity libraries · 6000.3.8.zip · 2.89 MB](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/6000.3.8.zip)
 
@@ -9,6 +9,8 @@
 ## 中文
 
 《群岛远征》是《王国：两位君主》的非官方战役 MOD，支持单人和本地双人。每次远征的航线和资源分布都会变化。查看航图，挑选下一座岛，完成任务升级君主，带上黄金剑、穿云弩、星象仪或震地巨锤迎战贪婪怪。
+
+**R88 首航修复**　修复了首岛出航时提前确认可能跳过远征选岛、登陆二岛后 Tab 仍显示在一岛的问题。单人和本地双人均适用。
 
 **R87 狮鹫出场**　狮鹫在出生岛沿用经典外观，补充落地和骑乘前的显示恢复。其他岛屿仍可使用主题外观。
 
@@ -34,10 +36,10 @@
    - 请用页首的完整包链接。GitHub 的 Code → Download ZIP 会额外套一层仓库目录，里面还有压缩包。
 3. **从旧版升级**时，将 `BepInEx/plugins/KingdomExpedition` 移出游戏目录备份，只放入新包中同路径的插件文件夹。保留游戏根目录下的 `KingdomExpedition` 存档文件夹。
 4. 从 Steam 启动，选「是」进入独立远征档案，选「否」玩原版。切换档案需要重启游戏。
-5. 选择远征后，确认 `KingdomExpedition/Startup-R87.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
+5. 选择远征后，确认 `KingdomExpedition/Startup-R88.log` 本次启动记录中有 `storage redirected verified`。**未见选择框或未确认切换时，请退出，不要读档或新建战役。**
 6. 新建战役时，从「经典王国」向左切换一次，选择「群岛远征」。
 
-**旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。出航前会保存快照。若当前分支或种子无法确认，已生效升级仍可用，航图、岛屿任务和远征写入会暂缓。请保留存档和日志，避免反复覆盖。
+**旧档续玩**　先备份整个 `KingdomExpedition/Saves` 和 `current-profile.txt`，再从原槽继续。如果已经到二岛，航图却仍显示一岛，先重读原档。核验通过后会优先恢复首航快照。若缺少选择记录并出现补选提示，请按原路线选择「是」进入 II-A，或「否」进入 II-B。确认后自动备份并锁定路线，已有地块保持不变。选择「取消」仍能继续玩远征。分支待核对时，已生效升级保留，岛屿任务和远征记录写入暂缓。
 
 ### 首次启动与离线补丁
 
@@ -60,6 +62,8 @@
 ## English
 
 Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playable solo or in local co-op. Each expedition reshuffles routes and resources. Chart your course, complete missions to upgrade your monarch, and fight the Greed with the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer.
+
+**R88 first voyage fix**　Confirming early could skip route selection and leave the chart showing Island I after landing on Island II. This fix applies to solo and local co-op campaigns.
 
 **R87 griffin arrival**　Griffins keep their classic appearance on islands with a griffin spawn. Visibility recovery now covers landing and the time before mounting. Other islands retain their themed appearances.
 
@@ -85,10 +89,10 @@ Head Start drops 10 coins on first arrival at each new island. Daily Fortune dro
    - Use the Full link above. Code → Download ZIP wraps the repository and its archives in another folder.
 3. **Upgrading** — Move `BepInEx/plugins/KingdomExpedition` outside the game folder as a backup. Copy only the matching plugin folder from the new ZIP into its place. Keep the separate `KingdomExpedition` save folder in the game root.
 4. Launch from Steam. Choose **Yes** for separate Expedition saves or **No** for the original game. Restart to switch profiles.
-5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R87.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
+5. After choosing Yes, look for `storage redirected verified` in the latest launch entries of `KingdomExpedition/Startup-R88.log`. **If the prompt or confirmation is missing, exit without loading or starting a campaign.**
 6. For a new campaign, move left once from Classic and select **Expedition**.
 
-**Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. A snapshot is saved before sailing. If the branch or world seed cannot be verified, existing upgrades stay active while the sailing chart, island tasks and Expedition writes pause. Keep your saves and logs.
+**Existing campaigns**　Back up `KingdomExpedition/Saves` and `current-profile.txt`, then continue in the same slot. If you landed on Island II but the chart still shows Island I, reload your save. The mod checks for a matching first voyage snapshot. If prompted to restore your route, choose Yes for II-A or No for II-B. Confirmation backs up the record and locks the route. Existing terrain stays unchanged. Cancel to keep playing Expedition. Until the route is verified, existing upgrades remain active while island tasks and Expedition writes pause.
 
 ### First launch and offline libraries
 
@@ -110,4 +114,4 @@ P1 and P2 use F and L for weapons, W and U for relics. On controllers, use X / �
 
 ---
 
-Steam 2.5.4 为构建基线，R87 尚未在该版本实机验收。 R87 targets Steam 2.5.4. Playtesting on that version is still pending.
+Steam 2.5.4 为构建基线，R88 尚未在该版本实机验收。 R88 targets Steam 2.5.4. Playtesting on that version is still pending.
