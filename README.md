@@ -59,6 +59,195 @@
 
 </details>
 
+<details>
+<summary>R76 至 R83 · 腐化群岛与双人操作</summary>
+
+**R83 · 城墙与火箭**
+
+- 修复了城墙受损后变回经典外观、火锤强化的火箭落地后长时间不消失的问题。
+
+**R82 · 钻石价格**
+
+- 调整坐骑和装备的解锁价格。毛驴和甲虫各需 1 颗钻石，神器每件 3 颗，武器每把 4 颗。
+
+**R80–R81 · 双人升级**
+
+- 两位玩家可以分别用键盘选择升级。1P 用 WASD 移动、F 确认，2P 用 UJHK 移动、L 确认。
+
+**R79 · 战役选单**
+
+- 更换了远征卡面，新画面是一艘驶向腐化群岛的帆船。
+
+**R78 · 十岛资源分布**
+
+- 新远征按可用资源分配十座岛。每条五岛航线上的资源不重复，岔路上错过的独有资源可在第二章补齐。
+
+**R76–R77 · 远征难度与第二章**
+
+- 新增远征Ⅰ至Ⅴ，通关后逐级解锁。高难度下会遇到混合敌军、更长的夜晚或更频繁的血月。
+- 解放前五座岛后，可前往「腐化群岛」继续探索五座新岛。各岛有不同的祝福或负面效果，解放岛屿可消除负面效果。
+
+</details>
+
+<details>
+<summary>R56 至 R75 · 分身、航图与君主成长</summary>
+
+**R75 · 登岛与返航**
+
+- 抵达目的地后再结算出航升级。重返旧岛时，改善了航线、资源和任务进度的恢复。
+
+**R72–R74 · 继位与双人钱袋**
+
+- 改善了丢冠继位后的进度恢复，修复了一方升级钱袋会影响另一方的问题。
+
+**R71 · 阿尔弗雷德的分身**
+
+- 分身会骑乘与本体相同的坐骑，修复了狮鹫、狼和地狱犬等坐骑变成普通马的问题。
+
+**R70 · 启动与存档选择**
+
+- 修复了 Steam 已经运行却仍被拦在启动界面的问题。游戏自动重启后可重新选择存档。
+
+**R69 · 地狱犬与君主技能**
+
+- 修复了地狱犬召唤的远程阴兵无法射击、退场时额外消耗充能的问题。战斗鼓舞、蝙蝠变身和分身在冷却结束后可正常使用。
+
+**R68 · 启动提示**
+
+- 改进 Steam 启动状态的识别，并在启动失败时提供更清楚的提示。
+
+**R66–R67 · 钱袋升级**
+
+- 金币和宝石统一放在一个钱袋里。拥有对应奥林匹斯资源时，升级可换用赫尔墨斯钱袋，袋底的金钻标示等级。
+
+**R64–R65 · 分身共鸣与解放奖励**
+
+- 触发共鸣后，分身退场即可再次召唤。修复了在同一座岛上无法再次召唤的问题。
+- 摧毁山体门后，每位君主额外获得 1 点升级奖励。完成本岛全部任务也不影响领取，每岛限一次。
+
+**R63 · 五岛资源分布**
+
+- 调整五座岛上坐骑、武器、雕像、神器和隐士的分布，让不同航线有更多差异。
+
+**R62 · 航图与图鉴**
+
+- 可以按岛屿在航图上的位置上下左右选岛。已揭示的资源增加全彩图标和用途说明。
+
+**R60–R61 · 黄金剑**
+
+- 剑尖触地后，剑气从落点向上斩击飞行怪。提高了挥剑伤害，稍晚进入攻击范围的地面敌人也能被击中。
+
+**R59 · 海拉的阴兵**
+
+- 修复了阴兵弓手的箭落地后长时间不消失的问题。
+
+**R58 · 分身武器**
+
+- 阿尔弗雷德和分身可以从各自的位置同时使用同一把武器。一次合计消耗 1 枚金币，共用一次冷却。
+
+**R57 · 语言设置**
+
+- 编年史可跟随游戏语言，也可以手动切换简体中文和英文。
+
+**R56 · 武器范围**
+
+- 调整了黄金剑和震地巨锤的攻击范围，以及星象仪的传送落点和减速时长。
+
+</details>
+
+<details>
+<summary>早期版本至 R55 · 武器与君主成长</summary>
+
+**R55 · 岛屿解放**
+
+- 五座岛的解放奖励分别结算。修复了奥林匹斯满级城堡外观重叠的问题。
+
+**R53–R54 · 存档保护**
+
+- 加强原版与远征存档的隔离。游戏重启后会再次提示选择存档。
+
+**R50–R52 · 武器命中效果**
+
+- 穿云弩贯穿敌人时逐个闪光，星象仪闪现途中也能造成伤害。黄金剑加长了剑身，新增蓄力和重劈音效。
+
+**R49 · 海拉的弓手**
+
+- 修复了海拉召出的阴兵弓手拉弓却射不出箭的问题。
+
+**R48 · 君主成长**
+
+- 武器与君主技能也能享受冷却缩减和共鸣效果。
+
+**R46–R47b · 四把武器调整**
+
+- 穿云弩可连续贯穿整排敌人。巨锤扩大两侧攻击范围，星象仪在闪现起点留下减速星阵，黄金剑调整了蓄力和落剑节奏。
+
+**R44–R45 · 旧档与骑行**
+
+- 修复了旧档中人物重复出现、蝙蝠变身冷却异常和连续骑行时加速异常的问题。
+
+**R42–R43 · 重击**
+
+- 震地巨锤能打断两侧地面敌人的追击。黄金剑加入蓄力重劈，可同时击中前方多个目标。
+
+**R40–R41 · 传送门与营地**
+
+- 「心惊胆战」生效时，经过空闲传送门会隐藏紫光并静音。补齐希腊投石车营地的后墙和灌木。
+
+**R36–R39 · 坐骑与装备**
+
+- 地狱三头犬改为在坐骑点解锁。统一了四把武器的装备与祭坛图标，调低部分攻击音效。
+
+**R34–R35 · 骑行与群体攻击**
+
+- 坐骑恢复满体力后立即解除疲劳。星象仪和震地巨锤单次最多可命中 99 个目标。
+
+**R29–R33 · 武器表现**
+
+- 加快黄金剑挥斩，巨锤落地时新增雷击与地裂效果，星象仪命中时出现星芒。缩小营地武器徽章，方便分屏查看。
+
+**R28 · 航行升级**
+
+- 岛屿之间的每段航行都可以升级，包括返航。改善了航行中断后的进度恢复。
+
+**R25–R27 · 登船与钻石**
+
+- 修复农民登船超员和洛基变身冷却异常，调整各岛钻石分布与解锁价格。
+
+**R22–R24 · 登船技能与洛基权杖**
+
+- 登船技能不再重复购买，已重复花费的点数会退还。修复了洛基化身难民时拾取金币会被招募的问题。
+
+**R19–R21 · 安装与双人操作**
+
+- 加入完整解压版，启动时可选择原版或远征存档。完善单人和双人模式下的武器与神器操作。
+
+**R16–R18 · 航图与换装**
+
+- 在编年史中可以逐岛查看资源，无需出航。修复了切换人物与神器时的外观异常，以及洛基解除变身后镜头停留的问题。
+
+**R15 · 君主武器**
+
+- 新增黄金剑、穿云弩、星象仪和震地巨锤。可在祭坛切换武器，双人模式下两位君主各自出招。
+
+**R12–R14 · 任务与资源**
+
+- 任务奖励卷轴增加完成条件，调整五岛资源分布。远征入口移到经典王国左侧。
+
+**R7–R11 · 岛屿与营地**
+
+- 不同岛屿会播放对应的原版配乐。修复了部分农舍、背景墙和镰刀铺缺失的问题，调整了切换祭坛的高度。
+
+**R4–R6 · 手柄导航**
+
+- 一号玩家可同时按下左右摇杆打开编年史，用十字键选岛。出航前增加目的地确认。
+
+**初版至 R3 · 群岛远征**
+
+- 加入五岛分岔航线、随机资源和远征任务。可单人或本地双人游玩，出航前能查看下一座岛的资源。
+
+</details>
+
 **检查更新**　按 Tab 打开编年史，选择「设置 → 检查更新」。检查不会自动安装更新。若无法连接，可复制 QQ 群号 **625358819**。请退出游戏后按下方说明升级。
 
 **天赋收益**　首次登陆新岛时，开门红掉落 10 枚金币。日进斗金每天黎明掉落 2/3/4 枚。赏金猎人按每夜击杀结算，每 30/25/20 名敌人奖励 1 枚，每夜最多 8/12/15 枚。三项收益全档共享，记得拾取金币。按 Tab 打开「君主成长」可查看累计掉落。
@@ -150,6 +339,195 @@ Kingdom Expedition is an unofficial campaign mod for *Kingdom Two Crowns*, playa
 
 - Added eight talents and adjusted six. Head Start rewards your first landing on each new island. Bounty Hunter pays for nightly kills.
 - Kingdom One Crown only appears when sailing in co-op. Existing runs keep their original talent pool.
+
+</details>
+
+<details>
+<summary>R76–R83 · The Corrupted Isles and co-op controls</summary>
+
+**R83 · Walls and fire arrows**
+
+- Damaged walls keep their themed appearance. Fire arrows enhanced by the hammer no longer linger on the ground.
+
+**R82 · Gem prices**
+
+- Revised unlock costs. The donkey and beetle cost 1 gem each, relics cost 3 each and weapons cost 4 each.
+
+**R80–R81 · Co-op upgrades**
+
+- Each player can navigate upgrades independently. P1 uses WASD and F to confirm. P2 uses UJHK and L.
+
+**R79 · Campaign selection**
+
+- The new expedition card shows a ship sailing toward the Corrupted Isles.
+
+**R78 · Resources across ten islands**
+
+- New expeditions distribute available resources across ten islands. Each five-island route avoids repeats. Resources exclusive to the other branch can be found in Chapter II.
+
+**R76–R77 · Expedition tiers and Chapter II**
+
+- Added five difficulty tiers, unlocked in sequence. Higher tiers introduce mixed enemy forces, longer nights or more frequent Blood Moons.
+- After liberating five islands, you can sail to five more in the Corrupted Isles. Each has its own blessing or penalty. Liberation clears the penalty.
+
+</details>
+
+<details>
+<summary>R56–R75 · Clones, charts and monarch upgrades</summary>
+
+**R75 · Arrivals and return voyages**
+
+- Voyage upgrades take effect on arrival. Returning to a previously visited island now restores routes, resources and mission progress more reliably.
+
+**R72–R74 · Succession and co-op purses**
+
+- Improved progress recovery after losing the crown. Upgrading one player’s purse no longer affects the other player.
+
+**R71 · Alfred’s clones**
+
+- Clones now match Alfred’s mount. Griffins, wolves and Cerberus no longer appear as ordinary horses.
+
+**R70 · Startup and save selection**
+
+- Fixed a startup issue that could block play while Steam was running. You can choose your save again after an automatic restart.
+
+**R69 · Cerberus and ruler abilities**
+
+- Ranged spirits summoned by Cerberus can fire again. Their departure no longer costs an extra charge. Fixed abilities getting stuck after cooldown, including battle inspiration, bat form and clones.
+
+**R68 · Startup messages**
+
+- Improved Steam detection and made startup errors easier to identify.
+
+**R66–R67 · Purse upgrades**
+
+- Coins and gems now share one purse. With the required Olympus content, upgrades unlock the Hermes purse. Gold diamonds along its base show the upgrade level.
+
+**R64–R65 · Clone Resonance and liberation rewards**
+
+- When Resonance triggers, you can summon clones again as soon as they disappear. Fixed repeat summons on the same island.
+- Destroying the cliff portal grants each monarch one extra upgrade point per island, even after all island missions are complete.
+
+**R63 · Island resources**
+
+- Adjusted the distribution of mounts, weapons, statues, relics and hermits to give routes more variety.
+
+**R62 · Charts and resource guide**
+
+- Navigate in four directions using the islands’ positions on the chart. Revealed resources have full-color icons and descriptions.
+
+**R60–R61 · Golden Sword**
+
+- When the blade touches down, a rising slash hits flying enemies. Swings deal more damage and catch ground enemies entering the area just after impact.
+
+**R59 · Hel’s archers**
+
+- Arrows fired by spectral archers no longer linger on the ground.
+
+**R58 · Clone weapons**
+
+- Alfred and his clones can fire the same weapon from their own positions for a total of one coin and one shared cooldown.
+
+**R57 · Language settings**
+
+- The Chronicle can follow the game language or switch manually between Simplified Chinese and English.
+
+**R56 · Weapon reach**
+
+- Adjusted Golden Sword and Quake Hammer reach, along with the Astrolabe’s teleport destination and slow duration.
+
+</details>
+
+<details>
+<summary>Early builds through R55 · Weapons and monarch upgrades</summary>
+
+**R55 · Island liberation**
+
+- Each island now tracks its own liberation reward. Fixed overlapping artwork on fully upgraded Olympus castles.
+
+**R53–R54 · Save protection**
+
+- Improved separation of base game and expedition saves. The save prompt returns after a restart.
+
+**R50–R52 · Weapon effects**
+
+- The Skybreaker Crossbow flashes on each hit. The Astrolabe damages enemies along its teleport path. The Golden Sword gained a longer blade and new charge and impact sounds.
+
+**R49 · Hel’s archers**
+
+- Fixed spectral archers drawing their bows without firing.
+
+**R48 · Monarch upgrades**
+
+- Cooldown reduction and Resonance now apply to weapons and ruler abilities.
+
+**R46–R47b · Four weapon changes**
+
+- Crossbow bolts can pierce an entire line of enemies. The hammer reaches farther on both sides, the Astrolabe leaves a slowing field behind and the sword has a revised windup and strike.
+
+**R44–R45 · Existing saves and riding**
+
+- Fixed duplicate characters in older saves, incorrect bat transformation cooldowns and inconsistent acceleration during long rides.
+
+**R42–R43 · Heavy attacks**
+
+- The Quake Hammer interrupts pursuing ground enemies on both sides. The Golden Sword gained a charged strike that hits multiple enemies ahead.
+
+**R40–R41 · Portals and camps**
+
+- The portal stealth effect now silences idle portals and hides their purple glow as you pass. Restored missing walls and bushes at Greek catapult camps.
+
+**R36–R39 · Mounts and equipment**
+
+- Cerberus now unlocks at a mount site. Weapon icons match their shrines, and several attack sounds are quieter.
+
+**R34–R35 · Riding and area attacks**
+
+- Mounts recover from fatigue as soon as stamina refills. The Astrolabe and Quake Hammer can hit up to 99 targets per attack.
+
+**R29–R33 · Weapon effects**
+
+- Faster sword swings, lightning and ground cracks on hammer impact, and starbursts on Astrolabe hits. Smaller weapon emblems fit split-screen play better.
+
+**R28 · Voyage upgrades**
+
+- Upgrades are available on every crossing, including return trips. Improved recovery after interrupted voyages.
+
+**R25–R27 · Boarding and gems**
+
+- Fixed excess farmers boarding and incorrect Loki transformation cooldowns. Adjusted gem distribution and unlock prices.
+
+**R22–R24 · Boarding skills and Loki’s Staff**
+
+- Duplicate boarding skill purchases are refunded and cannot be repeated. Collecting coins while disguised as a vagrant no longer recruits the player.
+
+**R19–R21 · Installation and co-op controls**
+
+- Added a full ZIP package and a startup choice between base game and expedition saves. Improved weapon and relic controls for solo and local co-op.
+
+**R16–R18 · Charts and equipment**
+
+- Inspect island resources in the Chronicle without setting sail. Fixed visual issues when switching rulers and relics, and a stuck camera after ending Loki’s transformation.
+
+**R15 · Monarch weapons**
+
+- Introduced the Golden Sword, Skybreaker Crossbow, Astrolabe and Quake Hammer. Switch weapons at shrines and attack independently in co-op.
+
+**R12–R14 · Missions and resources**
+
+- Mission reward scrolls now show completion requirements. Revised resource placement across five islands and moved the expedition card to the left of Classic.
+
+**R7–R11 · Islands and camps**
+
+- Islands now use matching music from the base game. Restored missing farmhouses, walls and scythe shops, and adjusted shrine height.
+
+**R4–R6 · Controller navigation**
+
+- Player 1 can press both sticks to open the Chronicle and use the D-pad to choose an island. A confirmation prompt appears before departure.
+
+**Launch through R3 · Kingdom Expedition**
+
+- Introduced branching routes across five islands, randomized resources and expedition missions for solo and local co-op. Preview the next island’s resources before sailing.
 
 </details>
 
