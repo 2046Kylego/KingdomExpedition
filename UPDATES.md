@@ -8,6 +8,7 @@
 
 ### 2026-12-30
 
+- **R105** 在编年史的「设置」页打开「更新日志」，离线也能查看历次更新。用鼠标滚轮、手柄右摇杆或上下方向键滚动，选择「返回设置」即可回到原来的位置。
 - **R104** 修复了树木和地面遮挡王权震怒护罩、冲击波、武器和技能特效的问题。随身金库在回收成功时立即显示数量并计入编年史。没有银行家时先保留金币，遇到银行家后自动存入，包括旧档中各岛尚未入账的金币。
 - **R103** 星象仪沿途命中时的闪光和音效更清晰，星柱更快升起并分束淡出。星座保留至引爆，修复了阵面和星柱底部被遮挡的问题。
 - **R102** 修复了黄金剑落下时可能漏掉身后贴身敌人的问题。
@@ -70,6 +71,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-30
 
+- **R105** Open the update log in Chronicle settings to read past updates offline. Scroll with the mouse wheel, right stick or arrow keys. Choose Back to settings to return to the same button.
 - **R104** Fixed trees and terrain obscuring Royal Wrath, weapons and other effects. Pocket Vault now shows recovered coins immediately and counts them in the Chronicle. The next available banker deposits any pending coins, including those from other islands in existing saves.
 - **R103** Astrolabe hits now have clearer flashes and sound. Star pillars rise faster and fade separately. The constellation stays visible until detonation, and terrain no longer cuts off the circle or pillar bases.
 - **R102** Fixed the Golden Sword missing enemies directly behind the monarch at close range.
