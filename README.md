@@ -1,20 +1,26 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R110 完整版 / Download R110 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R110-2.5.4.zip) · [更新日志](UPDATES.md#中文) · [Update history](UPDATES.md#english) · [English](#english)
+[下载 R112 完整版 / Download R112 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R112-2.5.4.zip) · [更新日志](UPDATES.md#中文) · [Update history](UPDATES.md#english) · [English](#english)
 
 ## 中文
 
-《王国：两位君主》非官方战役 MOD，支持单人和本地双人。每局自选航线，完成随机任务，搭配天赋和武器。解放前五座岛后，还能前往腐化群岛。
+《王国：两位君主》非官方战役 MOD，支持单人、本地双人和原版在线双人。每局自选航线，完成随机任务，搭配天赋和武器。解放前五座岛后，还能前往腐化群岛。
 
-适用于 Steam 版 2.5.4，R110 尚未在该版本实机验证。无需 DLC 即可游玩，部分内容需要对应 DLC。
+适用于 Steam 版 2.5.4，R112 尚未在该版本实机验证。无需 DLC 即可游玩，部分内容需要对应 DLC。
 
 ### 安装与开局
 
 1. 退出游戏，备份原版和远征存档。在 Steam 库右键游戏 → 管理 → 浏览本地文件。
 2. 将页首**完整包**解压到当前目录。确认 `BepInEx`、`dotnet` 和 `winhttp.dll` 与 `KingdomTwoCrowns.exe` 同级。已有其他加载器时请勿直接覆盖。
 3. 从 Steam 启动，首次加载可能需要几分钟。选「是」进入远征存档，选「否」玩原版。切换存档类型需重启游戏。
-4. 选择远征后，确认本次 `KingdomExpedition/Startup-R110.log` 中有 `storage redirected verified`。**没看到选择框或未确认切换成功，请退出游戏，先别读档或开新档。**
+4. 选择远征后，确认本次 `KingdomExpedition/Startup-R112.log` 中有 `storage redirected verified`。**没看到选择框或未确认切换成功，请退出游戏，先别读档或开新档。**
 5. 新建战役，从「经典王国」向左选「群岛远征」。想挑战远征难度，可从「诅咒」向右切换。
+
+### 在线双人
+
+双方安装相同版本的 MOD，使用相同配置，并确认都有本局所需的 DLC。启动游戏时双方选「是」。房主进入远征后，通过原版 Steam 联机流程邀请好友。进度保存在房主的远征存档中。
+
+双方在各自电脑上用 F 使用武器、W 使用神器。升级时用 WASD 选择、F 确认，两人都确认后出航。联机时打开编年史不会暂停游戏。已在 2.5.3 本机双开测试，Steam 双账号联机仍待验证。
 
 ### 常用操作
 
@@ -25,7 +31,7 @@
 | 选岛、确认 | 方向键，回车或空格 | 十字键，A 或 × |
 | 武器、神器 | 1P 用 F、W，2P 用 L、U | X、Y 或 □、△ |
 
-双人时由 1P 操作编年史。升级时，1P 用 W/S 选升级、A/D 选底栏、F 确认。2P 用 U/J 选升级、H/K 选底栏、L 确认。从第一项按上可直达「确认出航」，双方分别确认。
+本地双人时由 1P 操作编年史。升级时，1P 用 W/S 选升级、A/D 选底栏、F 确认。2P 用 U/J 选升级、H/K 选底栏、L 确认。从第一项按上可直达「确认出航」，双方分别确认。
 
 ### 版本升级
 
@@ -43,17 +49,23 @@
 
 ## English
 
-Kingdom Expedition is an unofficial solo and local co-op campaign for *Kingdom Two Crowns*. Choose your route, complete random missions and combine talents with weapons. Liberate the first five islands to sail to the Corrupted Isles.
+Kingdom Expedition is an unofficial campaign for *Kingdom Two Crowns* with solo, local co-op and native online co-op. Choose your route, complete random missions and combine talents with weapons. Liberate the first five islands to sail to the Corrupted Isles.
 
-R110 targets Steam 2.5.4. Playtesting on that version is pending. DLC is optional and unlocks its own content.
+R112 targets Steam 2.5.4. Playtesting on that version is pending. DLC is optional and unlocks its own content.
 
 ### Install and play
 
 1. Close the game and back up both save profiles. Right-click the game in Steam → Manage → Browse local files.
 2. Extract the **Full package** linked above. Check that `BepInEx`, `dotnet` and `winhttp.dll` sit beside `KingdomTwoCrowns.exe`. Avoid overwriting another loader.
 3. Launch from Steam. The first launch may take a few minutes. Choose **Yes** for Expedition saves or **No** for vanilla. Restart to switch profiles.
-4. For Expedition, check the latest run in `KingdomExpedition/Startup-R110.log` for `storage redirected verified`. **If the prompt or confirmation is missing, quit before loading or starting a campaign.**
+4. For Expedition, check the latest run in `KingdomExpedition/Startup-R112.log` for `storage redirected verified`. **If the prompt or confirmation is missing, quit before loading or starting a campaign.**
 5. Start a campaign and move left from Classic Kingdom to Kingdom Expedition. For Expedition difficulties, move right from Cursed.
+
+### Online co-op
+
+Use the same mod version and configuration on both PCs. Both players need the DLC used by the campaign. Choose **Yes** at startup on both PCs. The host loads Expedition and invites a friend through Steam as usual. The host keeps the campaign save.
+
+Each player uses F for weapons and W for relics on their own PC. Use WASD and F for upgrades. Both players must confirm to sail. The Chronicle does not pause online play. Tests used two local game instances on 2.5.3. Verification with two Steam accounts is pending.
 
 ### Controls
 
@@ -64,7 +76,7 @@ R110 targets Steam 2.5.4. Playtesting on that version is pending. DLC is optiona
 | Choose island, confirm | Arrows, Enter or Space | D-pad, A or × |
 | Weapon, relic | P1 F, W · P2 L, U | X, Y or □, △ |
 
-P1 controls the Chronicle in co-op. P1 uses W/S for upgrades, A/D for buttons and F to confirm. P2 uses U/J for upgrades, H/K for buttons and L to confirm. Press up on the first upgrade to select Set sail. Both players must confirm.
+P1 controls the Chronicle in local co-op. P1 uses W/S for upgrades, A/D for buttons and F to confirm. P2 uses U/J for upgrades, H/K for buttons and L to confirm. Press up on the first upgrade to select Set sail. Both players must confirm.
 
 ### Upgrade
 

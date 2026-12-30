@@ -6,8 +6,13 @@
 
 日期按发布仓库的提交时间整理。
 
+### 2026-12-31
+
+- **R112** 支持原版在线双人。双方安装相同版本后，由房主通过 Steam 邀请好友。两人各自操作武器、神器和升级，房主保存远征进度。
+
 ### 2026-12-30
 
+- **R111** 游戏和 Unity 版本只记入日志，读取失败也能正常选择存档。通过独立存档检查后才加载远征玩法。加载器可按修订号区分新旧插件，升级时仍请移走旧版。
 - **R110** 星象仪的起点法阵半径从 2 扩大到 2.5 身位。闪现命中或进入法阵的敌人和猎物都会减速 85%。离法阵越远，预警声和爆炸声越轻，阵心移出屏幕后静音。
 - **R109** 新远征的三项任务提高了本岛累计目标。「撒币女王」需有效消费 300 枚金币，「马不停蹄」需骑行 8888 米，「想致富，先撸树」需砍伐 100 棵树。已开始的远征沿用原目标。
 - **R108** 星象仪闪现时会击伤沿途和落点的猎物，命中后存活的猎物会减速 4 秒。起点法阵爆炸时，阵内的鹿会被一击击杀。
@@ -74,8 +79,13 @@
 
 Dates reflect commits to the distribution repository.
 
+### 2026-12-31
+
+- **R112** Added native online co-op. Install the same version on both PCs and invite a friend via Steam. Each player controls their own weapons, relics and upgrades. The host saves the expedition.
+
 ### 2026-12-30
 
+- **R111** Game and Unity versions are logged only. The save prompt still opens if version information is unavailable. Expedition features load after save isolation is verified. The loader can now distinguish plugin revisions. Still remove old copies when updating.
 - **R110** The Astrolabe’s starting circle now has a radius of 2.5 instead of 2. Enemies and wildlife hit by the blink or inside the circle are slowed by 85%. Warnings and the blast fade with distance and fall silent when the center moves off screen.
 - **R109** New expeditions have higher single-island goals. Spend 300 coins for Big Spender, ride 8,888 m for Nonstop Rider, or cut down 100 trees for Timber Pays. Ongoing expeditions keep their original goals.
 - **R108** The Astrolabe damages wildlife along the blink path and at the landing point. Surviving prey are slowed for 4 seconds. The blast kills any deer inside the starting circle.
