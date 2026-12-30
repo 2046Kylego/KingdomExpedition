@@ -1,0 +1,121 @@
+# 群岛远征 · Kingdom Expedition
+
+[返回说明书 / Back to guide](README.md) · [中文](#中文) · [English](#english)
+
+## 中文
+
+日期按发布仓库的提交时间整理。
+
+### 2026-12-30
+
+- **R101** 修复了经典岛上的火焰塔有时没有火油弹可用的问题。
+- **R100** 星象仪闪现时可以躲避攻击，沿途的敌人会减速。留在原地的星阵随后引爆，还能击中飞行怪。
+- **R99** 航图会显示所选岛屿的资源、祝福和解放进度。解放岛屿后，负面效果消失，祝福保留。
+- **R97** 草地可以蔓延到切换祭坛下方了。
+- **R96** 升级移速也能让海马滑得更快。修复了按返回键误关航图的问题。
+- **R94** 出航选岛时会自动跳过当前岛屿。
+- **R93** 黄金剑击中多个敌人时更容易看清。「王权震怒」的冲击波更远，护盾会跟着君主移动。编年史新增检查更新功能。
+
+### 2026-12-29
+
+- **R88** 修复了首次出航可能跳过选岛、抵达二岛后航图仍显示一岛的问题。
+- **R87** 狮鹫在出生岛恢复了经典出场动画。
+- **R86** 四把武器都能打中成年野猪了。修复了换骑后狮鹫隐形和钱袋扩容后金币、宝石大小异常的问题。
+- **R85** 新增骑行、建造铁制灯塔和伐木等随机任务。双人可以一起积累骑行里程。
+- **R84** 新增「开门红」「赏金猎人」等天赋。初登新岛或夜间杀敌也能赚金币。
+- **R83** 修复了城墙受损后变样、火箭落地后迟迟不消失的问题。
+
+### 2026-12-28
+
+- **R82** 调整了坐骑、神器和武器的钻石解锁价格。
+- **R80–R81** 双人可以在同一把键盘上各自选择升级。
+- **R79** 战役选单换上了驶向腐化群岛的新帆船插画。
+- **R78** 岔路上错过的独有资源，可以在腐化群岛找到。
+- **R76–R77** 新增逐级解锁的远征难度和第二章「腐化群岛」。新岛各有祝福或挑战，解放后可消除负面效果。
+- **R75** 抵达目的地后再结算升级。返航时，航线和任务进度也能更准确地恢复。
+- **R72–R74** 改善了丢冠继位后的进度恢复。双人升级钱袋时不会再影响队友。
+
+### 2026-12-27
+
+- **R71** 阿尔弗雷德的分身会骑上和本体一样的坐骑。
+- **R68–R70** 修复了 Steam 已启动却进不了游戏、地狱犬召出的弓手不射箭，以及部分君主技能冷却后仍无法使用的问题。
+
+### 2026-12-25
+
+- **R66–R67** 金币和宝石共用一个钱袋。拥有对应奥林匹斯内容时，还能升级为赫尔墨斯钱袋。
+- **R63–R65** 不同航线的资源差异更明显。摧毁山体门可获得额外升级奖励，触发共鸣后也能更快召回分身。
+- **R62** 航图支持按方向选岛，已发现的资源有了彩色图标和用途说明。
+
+### 2026-12-24
+
+- **R60–R61** 黄金剑落地后会向上斩出剑气，击中飞行怪。
+- **R58–R59** 阿尔弗雷德和分身可以同时出招。修复了海拉的阴兵弓箭落地后迟迟不消失的问题。
+- **R56–R57** 编年史支持中英文切换。调整了黄金剑和巨锤的攻击范围，以及星象仪的闪现落点。
+
+### 早期版本
+
+- **R49–R55** 各岛解放奖励分开领取。穿云弩贯穿敌人时更容易看清，黄金剑新增重劈音效。修复了海拉的弓手拉弓却不射箭的问题。
+- **R42–R48** 黄金剑可以蓄力重劈，巨锤能打断两侧敌人追击，穿云弩能贯穿整排敌人。武器和君主技能也能享受冷却缩减与共鸣。
+- **R29–R41** 地狱三头犬可在坐骑点解锁。坐骑恢复满体力即可继续奔跑。巨锤和星象仪新增雷击、地裂和星芒特效。
+- **R19–R28** 返航也可以升级了。修复了登船技能重复扣点、农民登船超员和洛基变身后被招募的问题。
+- **R12–R18** 新增黄金剑、穿云弩、星象仪和震地巨锤。可在祭坛换武器，也能随时打开编年史查看各岛资源。
+- **R1–R11** 单人或本地双人都能探索分岔航线，查看下一座岛的资源，完成随机任务。支持手柄选岛。
+
+## English
+
+Dates reflect commits to the distribution repository.
+
+### 2026-12-30
+
+- **R101** Fixed fire towers sometimes having no ammunition on classic islands.
+- **R100** Blinking with the Astrolabe makes you invulnerable and slows enemies in your path. The stars left behind explode shortly afterward, hitting airborne enemies too.
+- **R99** The chart shows resources, blessings and liberation status for the selected island. Liberation clears harmful effects and keeps local blessings.
+- **R97** Grass can now spread beneath swap shrines.
+- **R96** Speed upgrades let the Hippocampus glide faster. Going back no longer closes the chart by mistake.
+- **R94** Choosing a destination now skips your current island.
+- **R93** Golden Sword hits are easier to see in crowds. The royal shockwave reaches farther and the shield follows you. You can check for updates in the Chronicle.
+
+### 2026-12-29
+
+- **R88** Fixed the first voyage sometimes skipping island selection and leaving the chart on Island I.
+- **R87** The griffin’s original arrival animation is back on its home island.
+- **R86** All four weapons can hit adult boars. Fixed invisible griffins after switching mounts and incorrectly sized coins and gems in larger purses.
+- **R85** New missions include riding, building an iron lighthouse and cutting trees. Co-op partners share riding distance.
+- **R84** New talents such as Head Start and Bounty Hunter reward you for reaching new islands or defeating enemies at night.
+- **R83** Damaged walls keep their appearance and fire arrows no longer linger on the ground.
+
+### 2026-12-28
+
+- **R82** Adjusted gem prices for mounts, relics and weapons.
+- **R80–R81** Both players can choose upgrades independently on one keyboard.
+- **R79** The campaign menu now shows a ship sailing toward the Corrupted Isles.
+- **R78** You can find resources exclusive to routes you skipped in the Corrupted Isles.
+- **R76–R77** Unlock harder expeditions and sail to a second chapter, the Corrupted Isles. Each island brings blessings or challenges. Liberation removes harmful effects.
+- **R75** Voyage upgrades apply on arrival. Returning to an island now restores routes and mission progress more reliably.
+- **R72–R74** Succession preserves progress more reliably. Upgrading your purse no longer changes your partner’s.
+
+### 2026-12-27
+
+- **R71** Alfred’s clone now rides the same mount as Alfred.
+- **R68–R70** Fixed launch failures with Steam already running, summoned archers failing to shoot and some monarch abilities staying unavailable after cooldown.
+
+### 2026-12-25
+
+- **R66–R67** Coins and gems share one purse. With the relevant Olympus content, you can upgrade to the Hermes purse.
+- **R63–R65** Routes offer more varied resources. Destroying a cliff portal grants an extra upgrade, and resonance lets you summon your clone again sooner.
+- **R62** Navigate the chart by direction and see color icons and descriptions for discovered resources.
+
+### 2026-12-24
+
+- **R60–R61** The Golden Sword now sends an upward slash at flying enemies when it strikes the ground.
+- **R58–R59** Alfred and his clone can attack together. Arrows from Hel’s archers no longer linger on the ground.
+- **R56–R57** Switch the Chronicle between Chinese and English. Adjusted sword and hammer reach and the Astrolabe’s blink destination.
+
+### Earlier versions
+
+- **R49–R55** Collect liberation rewards separately on each island. Piercing shots are easier to follow, heavy sword strikes have new sounds and Hel’s archers can fire again.
+- **R42–R48** Charge a heavy sword strike, stop pursuers on both sides with the hammer or pierce a line of enemies with the crossbow. Cooldown reduction and resonance now apply to weapons and monarch abilities.
+- **R29–R41** Unlock Cerberus at a mount spot. Mounts can sprint again as soon as stamina refills. Hammer strikes crack the ground with lightning, and the Astrolabe lights up with stars.
+- **R19–R28** Return voyages now offer upgrades. Fixed duplicate boarding skill costs, too many farmers boarding and Loki being recruited while disguised.
+- **R12–R18** Choose the Golden Sword, Skybreaker Crossbow, Astrolabe or Quake Hammer at a shrine. Check island resources anytime in the Chronicle.
+- **R1–R11** Explore branching routes solo or in local co-op, preview island resources and complete random missions. Controllers support island selection.
