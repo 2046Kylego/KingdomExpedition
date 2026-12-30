@@ -8,6 +8,7 @@
 
 ### 2026-12-30
 
+- **R110** 星象仪的起点法阵半径从 2 扩大到 2.5 身位。闪现命中或进入法阵的敌人和猎物都会减速 85%。离法阵越远，预警声和爆炸声越轻，阵心移出屏幕后静音。
 - **R109** 新远征的三项任务提高了本岛累计目标。「撒币女王」需有效消费 300 枚金币，「马不停蹄」需骑行 8888 米，「想致富，先撸树」需砍伐 100 棵树。已开始的远征沿用原目标。
 - **R108** 星象仪闪现时会击伤沿途和落点的猎物，命中后存活的猎物会减速 4 秒。起点法阵爆炸时，阵内的鹿会被一击击杀。
 - **R107** 修复了本地双人升级时右侧玩家有时无法移动光标或按 K 误加点的问题。2P 用 U/J 上下选升级，H/K 左右选底栏，L 确认。在第一项按 U，再按 L 就能确认出航。
@@ -75,6 +76,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-30
 
+- **R110** The Astrolabe’s starting circle now has a radius of 2.5 instead of 2. Enemies and wildlife hit by the blink or inside the circle are slowed by 85%. Warnings and the blast fade with distance and fall silent when the center moves off screen.
 - **R109** New expeditions have higher single-island goals. Spend 300 coins for Big Spender, ride 8,888 m for Nonstop Rider, or cut down 100 trees for Timber Pays. Ongoing expeditions keep their original goals.
 - **R108** The Astrolabe damages wildlife along the blink path and at the landing point. Surviving prey are slowed for 4 seconds. The blast kills any deer inside the starting circle.
 - **R107** Fixed a local co-op issue where P2 could get stuck on upgrades or spend a point by pressing K. Use U/J for upgrades, H/K for the bottom buttons and L to confirm. From the first upgrade, press U then L to confirm sailing.
