@@ -8,6 +8,9 @@
 
 ### 2026-12-30
 
+- **R104** 修复了树木和地面遮挡王权震怒护罩、冲击波、武器和技能特效的问题。随身金库在回收成功时立即显示数量并计入编年史。没有银行家时先保留金币，遇到银行家后自动存入，包括旧档中各岛尚未入账的金币。
+- **R103** 星象仪沿途命中时的闪光和音效更清晰，星柱更快升起并分束淡出。星座保留至引爆，修复了阵面和星柱底部被遮挡的问题。
+- **R102** 修复了黄金剑落下时可能漏掉身后贴身敌人的问题。
 - **R101** 修复了经典岛上的火焰塔有时没有火油弹可用的问题。
 - **R100** 星象仪闪现时可以躲避攻击，沿途的敌人会减速。留在原地的星阵随后引爆，还能击中飞行怪。
 - **R99** 航图会显示所选岛屿的资源、祝福和解放进度。解放岛屿后，负面效果消失，祝福保留。
@@ -67,6 +70,9 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-30
 
+- **R104** Fixed trees and terrain obscuring Royal Wrath, weapons and other effects. Pocket Vault now shows recovered coins immediately and counts them in the Chronicle. The next available banker deposits any pending coins, including those from other islands in existing saves.
+- **R103** Astrolabe hits now have clearer flashes and sound. Star pillars rise faster and fade separately. The constellation stays visible until detonation, and terrain no longer cuts off the circle or pillar bases.
+- **R102** Fixed the Golden Sword missing enemies directly behind the monarch at close range.
 - **R101** Fixed fire towers sometimes having no ammunition on classic islands.
 - **R100** Blinking with the Astrolabe makes you invulnerable and slows enemies in your path. The stars left behind explode shortly afterward, hitting airborne enemies too.
 - **R99** The chart shows resources, blessings and liberation status for the selected island. Liberation clears harmful effects and keeps local blessings.
