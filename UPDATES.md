@@ -8,6 +8,8 @@
 
 ### 2026-12-30
 
+- **R109** 新远征的三项任务提高了本岛累计目标。「撒币女王」需有效消费 300 枚金币，「马不停蹄」需骑行 8888 米，「想致富，先撸树」需砍伐 100 棵树。已开始的远征沿用原目标。
+- **R108** 星象仪闪现时会击伤沿途和落点的猎物，命中后存活的猎物会减速 4 秒。起点法阵爆炸时，阵内的鹿会被一击击杀。
 - **R107** 修复了本地双人升级时右侧玩家有时无法移动光标或按 K 误加点的问题。2P 用 U/J 上下选升级，H/K 左右选底栏，L 确认。在第一项按 U，再按 L 就能确认出航。
 - **R106** 震地巨锤在君主脚下和左右各 2 身位内对敌人造成 22 点伤害，直接击杀鹿。外圈仍对敌人造成 5 点伤害，打鹿沿用原规则。地裂擦到鹿的身体也算命中，鹿身上会闪出蓝白冲击环。修正北欧箭塔悬空的木板，增加奇美拉嘴边白气卡帧和远征二及以上清怪后红月停滞的恢复处理。
 - **R105** 在编年史的「设置」页打开「更新日志」，离线也能查看历次更新。用鼠标滚轮、手柄右摇杆或上下方向键滚动，选择「返回设置」即可回到原来的位置。
@@ -73,6 +75,8 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-30
 
+- **R109** New expeditions have higher single-island goals. Spend 300 coins for Big Spender, ride 8,888 m for Nonstop Rider, or cut down 100 trees for Timber Pays. Ongoing expeditions keep their original goals.
+- **R108** The Astrolabe damages wildlife along the blink path and at the landing point. Surviving prey are slowed for 4 seconds. The blast kills any deer inside the starting circle.
 - **R107** Fixed a local co-op issue where P2 could get stuck on upgrades or spend a point by pressing K. Use U/J for upgrades, H/K for the bottom buttons and L to confirm. From the first upgrade, press U then L to confirm sailing.
 - **R106** The Quake Hammer deals 22 damage to enemies and kills deer at your position and up to 2 units on either side. Farther out, enemies still take 5 damage and the usual hunting rules apply. The shockwave now catches deer at the edge of their bodies and flashes a blue-white ring on impact. Fixed floating planks on Norse towers and added recovery for stuck Chimera breath and stalled red moons after combat on Expedition II and above.
 - **R105** Open the update log in Chronicle settings to read past updates offline. Scroll with the mouse wheel, right stick or arrow keys. Choose Back to settings to return to the same button.
