@@ -6,7 +6,7 @@
 
 《王国：两位君主》非官方战役 MOD，支持单人、本地双人和原版在线双人。每局自选航线，完成随机任务，搭配天赋和武器。解放前五座岛后，还能前往腐化群岛。
 
-适用于 Steam 版 2.5.4，R112 尚未在该版本实机验证。无需 DLC 即可游玩，部分内容需要对应 DLC。
+**Windows x64 · Steam 2.5.5**　请下载页首的 R112 完整包。文件名中的 `2.5.4` 是打包时的目标版本，2.5.5 使用同一个包。无需 DLC 即可游玩，部分内容需要对应 DLC。
 
 ### 安装与开局
 
@@ -20,7 +20,9 @@
 
 双方安装相同版本的 MOD，使用相同配置，并确认都有本局所需的 DLC。启动游戏时双方选「是」。房主进入远征后，通过原版 Steam 联机流程邀请好友。进度保存在房主的远征存档中。
 
-双方在各自电脑上用 F 使用武器、W 使用神器。升级时用 WASD 选择、F 确认，两人都确认后出航。联机时打开编年史不会暂停游戏。已在 2.5.3 本机双开测试，Steam 双账号联机仍待验证。
+双方在各自电脑上用 F 使用武器、W 使用神器。升级时用 WASD 选择、F 确认，两人都确认后出航。联机时打开编年史不会暂停游戏。
+
+**联机测试进度**　已在 2.5.3 本机双开测试，使用两个独立 Steam 账号联机仍待验证。
 
 ### 常用操作
 
@@ -51,7 +53,7 @@
 
 Kingdom Expedition is an unofficial campaign for *Kingdom Two Crowns* with solo, local co-op and native online co-op. Choose your route, complete random missions and combine talents with weapons. Liberate the first five islands to sail to the Corrupted Isles.
 
-R112 targets Steam 2.5.4. Playtesting on that version is pending. DLC is optional and unlocks its own content.
+**Windows x64 · Steam 2.5.5** — Use the R112 Full download at the top of this page. The `2.5.4` in the filename is the original build target. The same package is used for 2.5.5. DLC is optional and unlocks its own content.
 
 ### Install and play
 
@@ -65,7 +67,9 @@ R112 targets Steam 2.5.4. Playtesting on that version is pending. DLC is optiona
 
 Use the same mod version and configuration on both PCs. Both players need the DLC used by the campaign. Choose **Yes** at startup on both PCs. The host loads Expedition and invites a friend through Steam as usual. The host keeps the campaign save.
 
-Each player uses F for weapons and W for relics on their own PC. Use WASD and F for upgrades. Both players must confirm to sail. The Chronicle does not pause online play. Tests used two local game instances on 2.5.3. Verification with two Steam accounts is pending.
+Each player uses F for weapons and W for relics on their own PC. Use WASD and F for upgrades. Both players must confirm to sail. The Chronicle does not pause online play.
+
+**Online testing** — We tested two local game instances on 2.5.3. Testing with two separate Steam accounts is still pending.
 
 ### Controls
 
