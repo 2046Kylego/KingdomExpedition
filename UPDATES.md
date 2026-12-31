@@ -8,6 +8,7 @@
 
 ### 2026-12-31
 
+- **R119** 修复普通夜袭清场后工人仍不修墙的问题。连续 12 秒确认没有威胁后，受损城墙可重新请求维修。出现增援或反击时工人重新避险。在线双人请双方更新。
 - **R118** 随身金库的「金库 +1」提示恢复到原来的较低位置，减少分屏时文字被画面上沿裁掉的情况。
 - **R117** 解放普通岛后，本岛祝福永久惠及本档所有岛屿，负面词条清除。腐化岛净化后清除两项负面词条。编年史新增「全局祝福」，海图和解放提示显示变化。旧档自动继承已解放岛屿的祝福，联机双方请同步更新。
 - **R116** 远征Ⅰ～Ⅴ首登和回岛前四晚均按 20%、40%、65%、85% 限制夜袭强度，原版更弱时保留原值。前两晚血月改为普通夜袭，前四晚限制粉碎者、飞贼和骑士。第五晚恢复正常。拆门反击不变。离岛不足五天回访沿用旧倒计时，读档不刷新。兼容旧战役，联机双方请同步更新。
@@ -87,6 +88,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-31
 
+- **R119** Fixed builders ignoring damaged walls after a night raid. Walls can request repairs after 12 seconds without threats. Reinforcements or retaliation suspend these requests. Both online players should update.
 - **R118** Restored the lower position of the Pocket Vault popup so it stays easier to read in split-screen play.
 - **R117** Liberating an island makes its blessing permanent across the campaign and lifts its curse. Purifying a corrupted island lifts both curses. Check Global Blessings in the Chronicle, the chart and liberation notices. Existing campaigns inherit blessings from liberated islands. Both online players should update.
 - **R116** Expedition I–V now ease raids on every new island and return. The first four nights use 20%, 40%, 65% and 85% strength, keeping weaker native raids. Regular raids replace blood moons for two nights. Crushers, floaters and knights are capped for four nights. Night five and portal retaliation are unchanged. Reloading or returning within five days of departure preserves the original timer. Existing campaigns are supported. Both online players should update.
