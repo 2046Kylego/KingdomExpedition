@@ -8,6 +8,8 @@
 
 ### 2026-12-31
 
+- **R114** 修复战斗结束后死亡怪物仍可能让工人避险的问题，修正回岛后受损城墙可能显示为完整墙面的情况，修复钱袋显示金币时偶发的初始化错误。在线双人请双方同步更新。
+- **R113** 修复火焰塔投出的火罐落地后可能没有持续燃烧伤害的问题。
 - **R112** 支持原版在线双人。双方安装相同版本后，由房主通过 Steam 邀请好友。两人各自操作武器、神器和升级，房主保存远征进度。
 
 ### 2026-12-30
@@ -81,6 +83,8 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-31
 
+- **R114** Fixed a case where dead enemies could keep builders in hiding after combat. Damaged walls now refresh their appearance when revisiting an island. Fixed an intermittent error when displaying coins in the purse. Both online players should update together.
+- **R113** Fixed missing ground fire damage after fire tower projectiles land.
 - **R112** Added native online co-op. Install the same version on both PCs and invite a friend via Steam. Each player controls their own weapons, relics and upgrades. The host saves the expedition.
 
 ### 2026-12-30
