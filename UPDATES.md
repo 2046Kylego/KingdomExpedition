@@ -8,6 +8,7 @@
 
 ### 2026-12-31
 
+- **R116** 远征Ⅰ～Ⅴ首登和回岛前四晚均按 20%、40%、65%、85% 限制夜袭强度，原版更弱时保留原值。前两晚血月改为普通夜袭，前四晚限制粉碎者、飞贼和骑士。第五晚恢复正常。拆门反击不变。离岛不足五天回访沿用旧倒计时，读档不刷新。兼容旧战役，联机双方请同步更新。
 - **R115** 普通夜袭结束后，如果王国仍在避险，连续 12 秒确认没有威胁后会再次检查安全状态，让工人恢复工作。保留活怪、反击和传送门出兵判定。
 - **R114** 修复战斗结束后死亡怪物仍可能让工人避险的问题，修正回岛后受损城墙可能显示为完整墙面的情况，修复钱袋显示金币时偶发的初始化错误。在线双人请双方同步更新。
 - **R113** 修复火焰塔投出的火罐落地后可能没有持续燃烧伤害的问题。
@@ -84,6 +85,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-31
 
+- **R116** Expedition I–V now ease raids on every new island and return. The first four nights use 20%, 40%, 65% and 85% strength, keeping weaker native raids. Regular raids replace blood moons for two nights. Crushers, floaters and knights are capped for four nights. Night five and portal retaliation are unchanged. Reloading or returning within five days of departure preserves the original timer. Existing campaigns are supported. Both online players should update.
 - **R115** After a regular night raid, the game rechecks whether builders can safely return to work after 12 seconds without threats. Live enemies, retaliation waves and pending portal spawns still block recovery.
 - **R114** Fixed a case where dead enemies could keep builders in hiding after combat. Damaged walls now refresh their appearance when revisiting an island. Fixed an intermittent error when displaying coins in the purse. Both online players should update together.
 - **R113** Fixed missing ground fire damage after fire tower projectiles land.
