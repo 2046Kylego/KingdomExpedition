@@ -8,6 +8,8 @@
 
 ### 2026-12-31
 
+- **R121** 银行家暂时缺席时，「经济上行」也能读取本岛城堡的金库存款。
+- **R120** 天马飞行落地时触发巨锤地裂和范围伤害，播放黄金剑砸地声。无需装备武器，不额外扣币。在线双人请双方更新。
 - **R119** 修复普通夜袭清场后工人仍不修墙的问题。连续 12 秒确认没有威胁后，受损城墙可重新请求维修。出现增援或反击时工人重新避险。在线双人请双方更新。
 - **R118** 随身金库的「金库 +1」提示恢复到原来的较低位置，减少分屏时文字被画面上沿裁掉的情况。
 - **R117** 解放普通岛后，本岛祝福永久惠及本档所有岛屿，负面词条清除。腐化岛净化后清除两项负面词条。编年史新增「全局祝福」，海图和解放提示显示变化。旧档自动继承已解放岛屿的祝福，联机双方请同步更新。
@@ -88,6 +90,8 @@ Dates reflect commits to the distribution repository.
 
 ### 2026-12-31
 
+- **R121** Booming Economy now reads the island castle’s treasury when the banker is unavailable.
+- **R120** Pegasus now lands with the hammer’s ground slam and area damage, accompanied by the golden sword’s impact sound. No equipped weapon or extra coin is required. Both online players should update.
 - **R119** Fixed builders ignoring damaged walls after a night raid. Walls can request repairs after 12 seconds without threats. Reinforcements or retaliation suspend these requests. Both online players should update.
 - **R118** Restored the lower position of the Pocket Vault popup so it stays easier to read in split-screen play.
 - **R117** Liberating an island makes its blessing permanent across the campaign and lifts its curse. Purifying a corrupted island lifts both curses. Check Global Blessings in the Chronicle, the chart and liberation notices. Existing campaigns inherit blessings from liberated islands. Both online players should update.
