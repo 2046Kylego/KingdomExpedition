@@ -8,6 +8,7 @@
 
 ### 2027-01-01
 
+- **R123** 普通夜袭结束后，已脱离波次且原版确认没有威胁的残留敌人不再阻止工人修墙。仍在攻击、石化中或准备反击的敌人继续阻止临时派工。
 - **R122** 「日进斗金」每天黎明在每位君主身边各掉落 2/3/4 枚金币，单人收益不变。
 
 ### 2026-12-31
@@ -94,6 +95,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2027-01-01
 
+- **R123** After ordinary night raids, enemies outside a wave that the game no longer considers threats no longer block wall repairs. Attacks, petrified enemies and pending retaliation still prevent early repairs.
 - **R122** Daily Fortune now drops 2/3/4 coins beside each monarch at dawn. Solo rewards are unchanged.
 
 ### 2026-12-31
