@@ -6,6 +6,10 @@
 
 日期按发布仓库的提交时间整理。
 
+### 2027-01-02
+
+- **R128** 下调新战役远征Ⅰ至Ⅴ的出兵量，首岛前 30 天累计出兵目标约为诅咒的 1.2、1.5、1.75、2、2.3 倍。已有战役保留原难度。
+
 ### 2027-01-01
 
 - **R127** 修复冲撞怪死亡后仍被当作威胁，导致工人和村民来回逃跑、天亮后仍不复工的问题。旧档可继续，联机双方请更新。
@@ -96,6 +100,10 @@
 ## English
 
 Dates reflect commits to the distribution repository.
+
+### 2027-01-02
+
+- **R128** Reduced enemy numbers in new Expedition I–V campaigns. Over the first 30 days on the starting island, the five ranks now target about 1.2, 1.5, 1.75, 2 and 2.3 times the Cursed enemy count. Existing campaigns keep their original settings.
 
 ### 2027-01-01
 
