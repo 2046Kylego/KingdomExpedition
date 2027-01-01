@@ -6,6 +6,10 @@
 
 日期按发布仓库的提交时间整理。
 
+### 2027-01-01
+
+- **R122** 「日进斗金」每天黎明在每位君主身边各掉落 2/3/4 枚金币，单人收益不变。
+
 ### 2026-12-31
 
 - **R121** 银行家暂时缺席时，「经济上行」也能读取本岛城堡的金库存款。
@@ -87,6 +91,10 @@
 ## English
 
 Dates reflect commits to the distribution repository.
+
+### 2027-01-01
+
+- **R122** Daily Fortune now drops 2/3/4 coins beside each monarch at dawn. Solo rewards are unchanged.
 
 ### 2026-12-31
 
