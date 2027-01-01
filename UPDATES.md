@@ -8,6 +8,7 @@
 
 ### 2027-01-01
 
+- **R125** 修复血月清场后仍停在凌晨的问题。旧存档可直接继续，连续两轮确认没有敌人、反击或传送门出兵后恢复时间。在线双人请双方更新。
 - **R124** 升级菜单按单人、本地双人和联机显示键盘及手柄操作。支持左摇杆或十字键选择，下方面键确认，右侧面键撤销。联机双方各用本机 WASD 和 F。
 - **R123** 普通夜袭结束后，已脱离波次且原版确认没有威胁的残留敌人不再阻止工人修墙。仍在攻击、石化中或准备反击的敌人继续阻止临时派工。
 - **R122** 「日进斗金」每天黎明在每位君主身边各掉落 2/3/4 枚金币，单人收益不变。
@@ -96,6 +97,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2027-01-01
 
+- **R125** Fixed the clock staying frozen before dawn after a cleared Blood Moon. Existing saves are supported. Two consecutive checks must confirm there are no enemies, retaliation or pending portal spawns. Both online players should update.
 - **R124** The upgrade menu shows keyboard and controller controls for solo, local and online play. Use the left stick or D-pad, the bottom face button to confirm and the right one to undo. Online, each player can use WASD and F.
 - **R123** After ordinary night raids, enemies outside a wave that the game no longer considers threats no longer block wall repairs. Attacks, petrified enemies and pending retaliation still prevent early repairs.
 - **R122** Daily Fortune now drops 2/3/4 coins beside each monarch at dawn. Solo rewards are unchanged.
