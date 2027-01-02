@@ -1,19 +1,19 @@
 # 群岛远征 · Kingdom Expedition
 
-[下载 R134 完整版 / Download R134 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R134-2.5.4.zip) · [更新日志](UPDATES.md#中文) · [Update history](UPDATES.md#english) · [English](#english)
+[下载 R135 完整版 / Download R135 for Windows x64](https://raw.githubusercontent.com/2046Kylego/KingdomExpedition/refs/heads/main/KingdomExpedition-0.2-Full-R135-2.5.4.zip) · [更新日志](UPDATES.md#中文) · [Update history](UPDATES.md#english) · [English](#english)
 
 ## 中文
 
 《王国：两位君主》非官方战役 MOD，支持单人、本地双人和原版在线双人。每局自选航线，完成随机任务，搭配天赋和武器。解放前五座岛后，还能前往腐化群岛。
 
-**Windows x64 · Steam 2.5.5**　请下载页首的 R134 完整包。文件名中的 `2.5.4` 是打包时的目标版本，2.5.5 使用同一个包。无需 DLC 即可游玩，部分内容需要对应 DLC。
+**Windows x64 · Steam 2.5.5**　请下载页首的 R135 完整包。文件名中的 `2.5.4` 是打包时的目标版本，2.5.5 使用同一个包。无需 DLC 即可游玩，部分内容需要对应 DLC。
 
 ### 安装与开局
 
 1. 退出游戏，备份原版和远征存档。在 Steam 库右键游戏 → 管理 → 浏览本地文件。
 2. 将页首**完整包**解压到当前目录。确认 `BepInEx`、`dotnet` 和 `winhttp.dll` 与 `KingdomTwoCrowns.exe` 同级。已有其他加载器时请勿直接覆盖。
 3. 从 Steam 启动，首次加载可能需要几分钟。选「是」进入远征存档，选「否」玩原版。切换存档类型需重启游戏。
-4. 选择远征后，确认本次 `KingdomExpedition/Startup-R134.log` 中有 `storage redirected verified`。**没看到选择框或未确认切换成功，请退出游戏，先别读档或开新档。**
+4. 选择远征后，确认本次 `KingdomExpedition/Startup-R135.log` 中有 `storage redirected verified`。**没看到选择框或未确认切换成功，请退出游戏，先别读档或开新档。**
 5. 新建战役，从「经典王国」向左选「群岛远征」。想挑战远征难度，可从「诅咒」向右切换。
 
 ### 在线双人
@@ -57,14 +57,14 @@
 
 Kingdom Expedition is an unofficial campaign for *Kingdom Two Crowns* with solo, local co-op and native online co-op. Choose your route, complete random missions and combine talents with weapons. Liberate the first five islands to sail to the Corrupted Isles.
 
-**Windows x64 · Steam 2.5.5** — Use the R134 Full download at the top of this page. The `2.5.4` in the filename is the original build target. The same package is used for 2.5.5. DLC is optional and unlocks its own content.
+**Windows x64 · Steam 2.5.5** — Use the R135 Full download at the top of this page. The `2.5.4` in the filename is the original build target. The same package is used for 2.5.5. DLC is optional and unlocks its own content.
 
 ### Install and play
 
 1. Close the game and back up both save profiles. Right-click the game in Steam → Manage → Browse local files.
 2. Extract the **Full package** linked above. Check that `BepInEx`, `dotnet` and `winhttp.dll` sit beside `KingdomTwoCrowns.exe`. Avoid overwriting another loader.
 3. Launch from Steam. The first launch may take a few minutes. Choose **Yes** for Expedition saves or **No** for vanilla. Restart to switch profiles.
-4. For Expedition, check the latest run in `KingdomExpedition/Startup-R134.log` for `storage redirected verified`. **If the prompt or confirmation is missing, quit before loading or starting a campaign.**
+4. For Expedition, check the latest run in `KingdomExpedition/Startup-R135.log` for `storage redirected verified`. **If the prompt or confirmation is missing, quit before loading or starting a campaign.**
 5. Start a campaign and move left from Classic Kingdom to Kingdom Expedition. For Expedition difficulties, move right from Cursed.
 
 ### Online co-op

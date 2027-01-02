@@ -6,6 +6,10 @@
 
 日期按发布仓库的提交时间整理。
 
+### 2027-01-03
+
+- **R135** 增加战役确认兼容处理，避免部分环境下选中群岛远征后进入经典首岛。仅在确认时识别远征卡片。
+
 ### 2027-01-02
 
 - **R134** 修复在死亡之地骑乘狮鹫时坐骑可能隐身的问题。两位君主的狮鹫在该主题下均保留经典外观。
@@ -106,6 +110,10 @@
 ## English
 
 Dates reflect commits to the distribution repository.
+
+### 2027-01-03
+
+- **R135** Added a fallback for campaign confirmation when starting Expedition would otherwise open a classic first island. Highlighting the card alone never selects Expedition.
 
 ### 2027-01-02
 
