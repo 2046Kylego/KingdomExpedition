@@ -8,6 +8,7 @@
 
 ### 2027-01-02
 
+- **R132** 震地巨锤在身躯内部和前后各 2 格内对敌伤害从 22 点调整为 11 点，鹿仍一击必杀。外围伤害和天马落地伤害不变。
 - **R131** 修复混合夜袭撤退和读档后波次识别问题，避免已撤离战斗的混合兵或无威胁的野猪阻碍血月结束。保留原有难度和旧档配置。
 - **R130** 修复传送门反击后，敌人已清空但血月或黑暗仍不结束的问题。
 - **R129** 修复本体和分身同时用震地巨锤击中同一敌人时将其击飞过远的问题。两锤分别造成伤害，只击飞一次。
@@ -106,6 +107,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2027-01-02
 
+- **R132** The hammer now deals 11 damage instead of 22 within 2 units on either side, including targets overlapping your mount. Deer in this area still die in one hit. Outer shockwave and Pegasus landing damage are unchanged.
 - **R131** Fixed mixed-wave tracking after reloads and delayed retreats. Mixed troops that have left combat and harmless boars no longer block blood moon recovery. Difficulty settings and existing saves are unchanged.
 - **R130** Fixed a stuck blood moon or darkness after all enemies from a portal retaliation were defeated.
 - **R129** Fixed excessive knockback when the monarch and clone hit the same enemy with the hammer. Both hits deal damage, with a single launch.
