@@ -8,6 +8,7 @@
 
 ### 2027-01-02
 
+- **R129** 修复本体和分身同时用震地巨锤击中同一敌人时将其击飞过远的问题。两锤分别造成伤害，只击飞一次。
 - **R128** 下调新战役远征Ⅰ至Ⅴ的出兵量，首岛前 30 天累计出兵目标约为诅咒的 1.2、1.5、1.75、2、2.3 倍。已有战役保留原难度。
 
 ### 2027-01-01
@@ -103,6 +104,7 @@ Dates reflect commits to the distribution repository.
 
 ### 2027-01-02
 
+- **R129** Fixed excessive knockback when the monarch and clone hit the same enemy with the hammer. Both hits deal damage, with a single launch.
 - **R128** Reduced enemy numbers in new Expedition I–V campaigns. Over the first 30 days on the starting island, the five ranks now target about 1.2, 1.5, 1.75, 2 and 2.3 times the Cursed enemy count. Existing campaigns keep their original settings.
 
 ### 2027-01-01
